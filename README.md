@@ -1,24 +1,39 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ardavanshamroshan/pydd/main/.github/readme/banner.png" alt="pydd web debugger" width="100%">
+</div>
+
 # pydd
 
-<p align="center">
-  <img src="docs/assets/images/logo-mark.png" width="96" alt="pydd" />
-</p>
+Inspect Python objects in the browser while developing FastAPI, Flask or Django applications. Outside an HTTP request, pydd uses [pydump](https://pypi.org/project/pydump-dd/) to display values in the terminal.
 
-**Documentation:** [English](https://ardavanshamroshan.github.io/pydd/) · [فارسی](https://ardavanshamroshan.github.io/pydd/fa/)  
-**PyPI:** [pydd-web](https://pypi.org/project/pydd-web/) · **GitHub:** [ardavanshamroshan/pydd](https://github.com/ardavanshamroshan/pydd)
+[English documentation](https://ardavanshamroshan.github.io/pydd/) · [فارسی](https://ardavanshamroshan.github.io/pydd/fa/) · [PyPI](https://pypi.org/project/pydd-web/) · [GitHub releases](https://github.com/ardavanshamroshan/pydd/releases)
 
-**Dump and die for Python web apps.** HTML dumps in the browser during HTTP requests; terminal output everywhere else.
+## Try it in a local FastAPI app
 
-Built on **[pydump](https://pypi.org/project/pydump-dd/)** (`pydump-dd` on PyPI — installed automatically when you install `pydd-web`):
+In a Python 3.10+ virtual environment, install the web package and server.
 
-```python
-import pydd  # installs dd/dump as builtins + FastAPI patch
-
-dd(user)     # no from-import needed in this file
-dump(data)
+```bash
+python -m pip install "pydd-web[fastapi]" uvicorn
 ```
 
-Explicit import still works: `from pydd import dd, dump, render_html, render_text`.
+Save the following as `main.py`. Import pydd before creating the FastAPI application.
+
+```python
+from fastapi import FastAPI
+from pydd import dd
+
+app = FastAPI()
+
+@app.get("/orders/{order_id}")
+def show_order(order_id: int):
+    order = {"id": order_id, "items": [{"sku": "A", "qty": 2}]}
+    dd(order)
+    return order
+```
+
+Run `python -m uvicorn main:app --reload` and open [order 17](http://127.0.0.1:8000/orders/17). Expand `items` to see the quantity. An HTTP 500 with the dump is expected. Remove `dd(order)` and refresh to see the ordinary JSON response.
+
+Use synthetic data on a local development server. Remove dump calls before deploying.
 
 ## Preview
 
@@ -146,6 +161,8 @@ uv run uvicorn main:app --reload
 
 ### Install into the pydd repo itself (development)
 
+Check [pyproject.toml](https://github.com/ardavanshamroshan/pydd/blob/main/pyproject.toml) for the required `pydump-dd` version. For a source checkout requiring 0.2.4, you can install the [matching terminal package](https://github.com/ardavanshamroshan/pydump) from a sibling checkout with `python -m pip install -e ../pydump` before installing pydd in the same virtual environment.
+
 ```bash
 cd /path/to/pydd
 pip install -e ".[dev]"
@@ -153,17 +170,6 @@ pip install -e ".[dev]"
 uv sync --extra dev
 uv run pytest -q
 ```
-
-### Test projects
-
-| Project | Stack |
-|---------|--------|
-| FastAPI | `../blog` |
-| Django | `../testDDInDjango` |
-| Flask | `../testDDInFlask` |
-| Terminal only | `../pyexample` (uses `pydump` directly) |
-
----
 
 ## FastAPI
 
@@ -180,7 +186,7 @@ uv run uvicorn main:app --reload
 Or with pip:
 
 ```bash
-pip install "pydd-web[fastapi]"
+pip install "pydd-web[fastapi]" uvicorn
 uvicorn main:app --reload
 ```
 
@@ -203,7 +209,7 @@ app = FastAPI()
 
 @app.get("/posts/{post_id}")
 def show_post(post_id: int):
-    post = load_post(post_id)
+    post = {"id": post_id, "title": "Sample post"}
     dd(post)   # HTML 500 in browser
 ```
 
