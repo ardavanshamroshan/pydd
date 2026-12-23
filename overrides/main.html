@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{# The i18n plugin supplies per-page language links. Material assumes site roots
+   and otherwise tries to fetch a separate sitemap for every article. #}
+{% block site_meta %}
+  {% for line in super().splitlines() if 'rel="alternate"' not in line %}
+    {{ line | safe }}
+  {% endfor %}
+{% endblock %}
+{% block content %}
+  <a class="library-back" href="https://ardavanshamroshan.github.io/#packages">{% if config.theme.language == 'fa' %}→ بسته‌ها{% else %}← All packages{% endif %}</a>
+  {{ super() }}
+{% endblock %}

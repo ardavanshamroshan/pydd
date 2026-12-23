@@ -2,70 +2,98 @@
 <!doctype html>
 <html lang="fa" class="no-js">
   <head>
-    
-      <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width,initial-scale=1">
-      
-        <meta name="description" content="Dump-and-die debugging for FastAPI, Flask, and Django — beautiful HTML pages.">
-      
-      
-      
-        <link rel="canonical" href="https://ardavanshamroshan.github.io/pydd/fa/upgrade/">
-      
-      
-        <link rel="prev" href="../demo/">
-      
-      
-        <link rel="next" href="../changelog/">
-      
-      
-        
-          <link rel="alternate" href="../../upgrade/" hreflang="en">
-        
-          <link rel="alternate" href="./" hreflang="fa">
-        
-      
-      
-      <link rel="icon" href="../../assets/images/logo-mark.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
-    
-    
-      
+
+
+
+
+          <meta charset="utf-8">
+
+          <meta name="viewport" content="width=device-width,initial-scale=1">
+
+
+
+            <meta name="description" content="Dump-and-die debugging for FastAPI, Flask, and Django — beautiful HTML pages.">
+
+
+
+
+
+
+
+            <link rel="canonical" href="https://ardavanshamroshan.github.io/pydd/fa/upgrade/">
+
+
+
+
+
+            <link rel="prev" href="../demo/">
+
+
+
+
+
+            <link rel="next" href="../changelog/">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <link rel="icon" href="../../assets/images/logo-mark.png">
+
+          <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+
+
+
+
+
+
         <title>راهنمای ارتقا - pydd</title>
-      
-    
-    
+
+
+
       <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
-      
-        
+
+
         <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
-      
-      
 
 
-    
-    
-      
-    
-    
-      
-        
-        
+
+
+
+
+
+
+
+
+
+
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Figtree:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
         <style>:root{--md-text-font:"Figtree";--md-code-font:"JetBrains Mono"}</style>
-      
-    
-    
-      <link rel="stylesheet" href="../../stylesheets/nova.css">
-    
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
-    
-      
 
-    
-    
-  </head>
+
+
+      <link rel="stylesheet" href="../../stylesheets/nova.css">
+
+      <link rel="stylesheet" href="../../stylesheets/library.css">
+
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+
+
+
+
+
+</head>
   
   
     
@@ -168,14 +196,14 @@
     
       <a
         href="../../upgrade/"
-        hreflang="en"
+        rel="alternate" hreflang="en"
         class="mint-lang__btn"
         title="English"
       >EN</a>
     
       <a
         href="./"
-        hreflang="fa"
+        rel="alternate" hreflang="fa"
         class="mint-lang__btn mint-lang__btn--active"
         title="فارسی"
       >FA</a>
@@ -1361,6 +1389,8 @@
               
               <article class="md-content__inner md-typeset">
                 
+  <a class="library-back" href="https://ardavanshamroshan.github.io/#packages">→ بسته‌ها</a>
+
                   
 
 
@@ -1376,7 +1406,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span>-U<span class="w"> </span>pydd-web
 </code></pre></div>
 <p>با uv:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>uv<span class="w"> </span>add<span class="w"> </span><span class="s2">&quot;pydd-web&gt;=0.2.4&quot;</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>uv<span class="w"> </span>add<span class="w"> </span><span class="s2">"pydd-web&gt;=0.2.4"</span>
 </code></pre></div>
 <h2 id="pypi-022">تغییر نام PyPI (0.2.2)<a class="headerlink" href="#pypi-022" title="Permanent link">&para;</a></h2>
 <table>
@@ -1451,7 +1481,7 @@
 </ol>
 <h2 id="pin">pin نسخه<a class="headerlink" href="#pin" title="Permanent link">&para;</a></h2>
 <p>در production از <code>dd()</code> استفاده نکنید. برای dev:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="s2">&quot;pydd-web&gt;=0.2.4,&lt;0.3&quot;</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="s2">"pydd-web&gt;=0.2.4,&lt;0.3"</span>
 </code></pre></div>
 <h2 id="_10">عیب‌یابی<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
 <table>
@@ -1500,6 +1530,7 @@
 
 
                 
+
               </article>
             </div>
           

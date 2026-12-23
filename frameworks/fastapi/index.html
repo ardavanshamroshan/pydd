@@ -2,70 +2,98 @@
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
-    
-      <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width,initial-scale=1">
-      
-        <meta name="description" content="Dump-and-die debugging for FastAPI, Flask, and Django — beautiful HTML pages.">
-      
-      
-      
-        <link rel="canonical" href="https://ardavanshamroshan.github.io/pydd/frameworks/fastapi/">
-      
-      
-        <link rel="prev" href="../../features/">
-      
-      
-        <link rel="next" href="../flask/">
-      
-      
-        
-          <link rel="alternate" href="./" hreflang="en">
-        
-          <link rel="alternate" href="../../fa/frameworks/fastapi/" hreflang="fa">
-        
-      
-      
-      <link rel="icon" href="../../assets/images/logo-mark.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
-    
-    
-      
+
+
+
+
+          <meta charset="utf-8">
+
+          <meta name="viewport" content="width=device-width,initial-scale=1">
+
+
+
+            <meta name="description" content="Dump-and-die debugging for FastAPI, Flask, and Django — beautiful HTML pages.">
+
+
+
+
+
+
+
+            <link rel="canonical" href="https://ardavanshamroshan.github.io/pydd/frameworks/fastapi/">
+
+
+
+
+
+            <link rel="prev" href="../../features/">
+
+
+
+
+
+            <link rel="next" href="../flask/">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <link rel="icon" href="../../assets/images/logo-mark.png">
+
+          <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+
+
+
+
+
+
         <title>FastAPI - pydd</title>
-      
-    
-    
+
+
+
       <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
-      
-        
+
+
         <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
-      
-      
 
 
-    
-    
-      
-    
-    
-      
-        
-        
+
+
+
+
+
+
+
+
+
+
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Figtree:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
         <style>:root{--md-text-font:"Figtree";--md-code-font:"JetBrains Mono"}</style>
-      
-    
-    
-      <link rel="stylesheet" href="../../stylesheets/nova.css">
-    
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
-    
-      
 
-    
-    
-  </head>
+
+
+      <link rel="stylesheet" href="../../stylesheets/nova.css">
+
+      <link rel="stylesheet" href="../../stylesheets/library.css">
+
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+
+
+
+
+
+</head>
   
   
     
@@ -168,14 +196,14 @@
     
       <a
         href="./"
-        hreflang="en"
+        rel="alternate" hreflang="en"
         class="mint-lang__btn mint-lang__btn--active"
         title="English"
       >EN</a>
     
       <a
         href="../../fa/frameworks/fastapi/"
-        hreflang="fa"
+        rel="alternate" hreflang="fa"
         class="mint-lang__btn"
         title="فارسی"
       >FA</a>
@@ -1120,6 +1148,8 @@
               
               <article class="md-content__inner md-typeset">
                 
+  <a class="library-back" href="https://ardavanshamroshan.github.io/#packages">← All packages</a>
+
                   
 
 
@@ -1133,12 +1163,12 @@
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">pip</label><label for="__tabbed_1_2">uv</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;pydd-web[fastapi]&quot;</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"pydd-web[fastapi]"</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>uvicorn<span class="w"> </span>main:app<span class="w"> </span>--reload
 </code></pre></div>
 </div>
 <div class="tabbed-block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>uv<span class="w"> </span>add<span class="w"> </span><span class="s2">&quot;pydd-web[fastapi]&quot;</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>uv<span class="w"> </span>add<span class="w"> </span><span class="s2">"pydd-web[fastapi]"</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>uv<span class="w"> </span>run<span class="w"> </span>uvicorn<span class="w"> </span>main:app<span class="w"> </span>--reload
 </code></pre></div>
 </div>
@@ -1153,7 +1183,7 @@
 <a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>
 <a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="n">app</span> <span class="o">=</span> <span class="n">FastAPI</span><span class="p">()</span>
 <a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="nd">@app</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;/posts/</span><span class="si">{post_id}</span><span class="s2">&quot;</span><span class="p">)</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="nd">@app</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"/posts/</span><span class="si">{post_id}</span><span class="s2">"</span><span class="p">)</span>
 <a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="k">def</span><span class="w"> </span><span class="nf">show_post</span><span class="p">(</span><span class="n">post_id</span><span class="p">:</span> <span class="nb">int</span><span class="p">):</span>
 <a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>    <span class="n">post</span> <span class="o">=</span> <span class="n">load_post</span><span class="p">(</span><span class="n">post_id</span><span class="p">)</span>
 <a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>    <span class="n">dd</span><span class="p">(</span><span class="n">post</span><span class="p">)</span>   <span class="c1"># HTML 500 in browser</span>
@@ -1178,7 +1208,7 @@
 <p>Refresh your browser tab — no auto-open.</p>
 <p>Host/port come from <code>HOST</code>/<code>PORT</code> or <code>UVICORN_HOST</code>/<code>UVICORN_PORT</code> (default <code>127.0.0.1:8000</code>).</p>
 <h2 id="verify-with-curl">Verify with curl<a class="headerlink" href="#verify-with-curl" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">&quot;%{http_code}&quot;</span><span class="w"> </span>http://127.0.0.1:8000/posts/1
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>curl<span class="w"> </span>-s<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s2">"%{http_code}"</span><span class="w"> </span>http://127.0.0.1:8000/posts/1
 <a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="c1"># 500 when dd() runs in route</span>
 </code></pre></div>
 <h2 id="testclient">TestClient<a class="headerlink" href="#testclient" title="Permanent link">&para;</a></h2>
@@ -1187,9 +1217,9 @@
 <a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">main</span><span class="w"> </span><span class="kn">import</span> <span class="n">app</span>
 <a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>
 <a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="n">client</span> <span class="o">=</span> <span class="n">TestClient</span><span class="p">(</span><span class="n">app</span><span class="p">)</span>
-<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="n">response</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;/debug&quot;</span><span class="p">)</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="n">response</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"/debug"</span><span class="p">)</span>
 <a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="k">assert</span> <span class="n">response</span><span class="o">.</span><span class="n">status_code</span> <span class="o">==</span> <span class="mi">500</span>
-<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="k">assert</span> <span class="s2">&quot;sf-dump&quot;</span> <span class="ow">in</span> <span class="n">response</span><span class="o">.</span><span class="n">text</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="k">assert</span> <span class="s2">"sf-dump"</span> <span class="ow">in</span> <span class="n">response</span><span class="o">.</span><span class="n">text</span>
 </code></pre></div>
 <h2 id="avoid-auto-patch-advanced">Avoid auto-patch (advanced)<a class="headerlink" href="#avoid-auto-patch-advanced" title="Permanent link">&para;</a></h2>
 <p>If you need zero import side effects:</p>
@@ -1220,6 +1250,7 @@
 
 
                 
+
               </article>
             </div>
           

@@ -2,70 +2,98 @@
 <!doctype html>
 <html lang="fa" class="no-js">
   <head>
-    
-      <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width,initial-scale=1">
-      
-        <meta name="description" content="Dump-and-die debugging for FastAPI, Flask, and Django — beautiful HTML pages.">
-      
-      
-      
-        <link rel="canonical" href="https://ardavanshamroshan.github.io/pydd/fa/frameworks/django/">
-      
-      
-        <link rel="prev" href="../flask/">
-      
-      
-        <link rel="next" href="../../api/">
-      
-      
-        
-          <link rel="alternate" href="../../../frameworks/django/" hreflang="en">
-        
-          <link rel="alternate" href="./" hreflang="fa">
-        
-      
-      
-      <link rel="icon" href="../../../assets/images/logo-mark.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
-    
-    
-      
+
+
+
+
+          <meta charset="utf-8">
+
+          <meta name="viewport" content="width=device-width,initial-scale=1">
+
+
+
+            <meta name="description" content="Dump-and-die debugging for FastAPI, Flask, and Django — beautiful HTML pages.">
+
+
+
+
+
+
+
+            <link rel="canonical" href="https://ardavanshamroshan.github.io/pydd/fa/frameworks/django/">
+
+
+
+
+
+            <link rel="prev" href="../flask/">
+
+
+
+
+
+            <link rel="next" href="../../api/">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <link rel="icon" href="../../../assets/images/logo-mark.png">
+
+          <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+
+
+
+
+
+
         <title>Django - pydd</title>
-      
-    
-    
+
+
+
       <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
-      
-        
+
+
         <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
-      
-      
 
 
-    
-    
-      
-    
-    
-      
-        
-        
+
+
+
+
+
+
+
+
+
+
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Figtree:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
         <style>:root{--md-text-font:"Figtree";--md-code-font:"JetBrains Mono"}</style>
-      
-    
-    
-      <link rel="stylesheet" href="../../../stylesheets/nova.css">
-    
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
-    
-      
 
-    
-    
-  </head>
+
+
+      <link rel="stylesheet" href="../../../stylesheets/nova.css">
+
+      <link rel="stylesheet" href="../../../stylesheets/library.css">
+
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+
+
+
+
+
+</head>
   
   
     
@@ -168,14 +196,14 @@
     
       <a
         href="../../../frameworks/django/"
-        hreflang="en"
+        rel="alternate" hreflang="en"
         class="mint-lang__btn"
         title="English"
       >EN</a>
     
       <a
         href="./"
-        hreflang="fa"
+        rel="alternate" hreflang="fa"
         class="mint-lang__btn mint-lang__btn--active"
         title="فارسی"
       >FA</a>
@@ -1120,6 +1148,8 @@
               
               <article class="md-content__inner md-typeset">
                 
+  <a class="library-back" href="https://ardavanshamroshan.github.io/#packages">→ بسته‌ها</a>
+
                   
 
 
@@ -1130,7 +1160,7 @@
 <h1 id="django">Django<a class="headerlink" href="#django" title="Permanent link">&para;</a></h1>
 <p>Django از <strong><code>PyddMiddleware</code></strong> در <code>MIDDLEWARE</code> استفاده می‌کند. boot mode هنوز نیست.</p>
 <h2 id="_1">نصب و اجرا<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;pydd-web[django]&quot;</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"pydd-web[django]"</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>python<span class="w"> </span>manage.py<span class="w"> </span>migrate
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>python<span class="w"> </span>manage.py<span class="w"> </span>runserver
 </code></pre></div>
@@ -1143,9 +1173,9 @@
 <a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="n">configure</span><span class="p">(</span><span class="n">project_root</span><span class="o">=</span><span class="n">BASE_DIR</span><span class="p">)</span>
 <a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
 <a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="n">MIDDLEWARE</span> <span class="o">=</span> <span class="p">[</span>
-<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="s2">&quot;django.middleware.security.SecurityMiddleware&quot;</span><span class="p">,</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="s2">"django.middleware.security.SecurityMiddleware"</span><span class="p">,</span>
 <a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>    <span class="c1"># ... middlewareهای دیگر ...</span>
-<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="s2">&quot;pydd.integrations.django.PyddMiddleware&quot;</span><span class="p">,</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="s2">"pydd.integrations.django.PyddMiddleware"</span><span class="p">,</span>
 <a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="p">]</span>
 </code></pre></div>
 <p><code>PyddMiddleware</code> را نزدیک انتهای لیست بگذارید.</p>
@@ -1155,13 +1185,13 @@
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pydd</span><span class="w"> </span><span class="kn">import</span> <span class="n">dd</span>
 <a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>
 <a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="k">def</span><span class="w"> </span><span class="nf">home</span><span class="p">(</span><span class="n">request</span><span class="p">):</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="k">return</span> <span class="n">HttpResponse</span><span class="p">(</span><span class="s1">&#39;&lt;a href=&quot;/dd/&quot;&gt;/dd/&lt;/a&gt;&#39;</span><span class="p">)</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="k">return</span> <span class="n">HttpResponse</span><span class="p">(</span><span class="s1">'&lt;a href="/dd/"&gt;/dd/&lt;/a&gt;'</span><span class="p">)</span>
 <a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>
 <a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="k">def</span><span class="w"> </span><span class="nf">debug_dump</span><span class="p">(</span><span class="n">request</span><span class="p">):</span>
 <a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="n">dd</span><span class="p">({</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>        <span class="s2">&quot;title&quot;</span><span class="p">:</span> <span class="s2">&quot;Django dd test&quot;</span><span class="p">,</span>
-<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>        <span class="s2">&quot;query&quot;</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">request</span><span class="o">.</span><span class="n">GET</span><span class="p">),</span>
-<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>        <span class="s2">&quot;user&quot;</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="n">request</span><span class="o">.</span><span class="n">user</span><span class="p">),</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>        <span class="s2">"title"</span><span class="p">:</span> <span class="s2">"Django dd test"</span><span class="p">,</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>        <span class="s2">"query"</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">request</span><span class="o">.</span><span class="n">GET</span><span class="p">),</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>        <span class="s2">"user"</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="n">request</span><span class="o">.</span><span class="n">user</span><span class="p">),</span>
 <a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>    <span class="p">})</span>
 </code></pre></div>
 <h2 id="url">URLها<a class="headerlink" href="#url" title="Permanent link">&para;</a></h2>
@@ -1170,8 +1200,8 @@
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">.</span><span class="w"> </span><span class="kn">import</span> <span class="n">views</span>
 <a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>
 <a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="n">urlpatterns</span> <span class="o">=</span> <span class="p">[</span>
-<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="n">path</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="p">,</span> <span class="n">views</span><span class="o">.</span><span class="n">home</span><span class="p">),</span>
-<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>    <span class="n">path</span><span class="p">(</span><span class="s2">&quot;dd/&quot;</span><span class="p">,</span> <span class="n">views</span><span class="o">.</span><span class="n">debug_dump</span><span class="p">),</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="n">path</span><span class="p">(</span><span class="s2">""</span><span class="p">,</span> <span class="n">views</span><span class="o">.</span><span class="n">home</span><span class="p">),</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>    <span class="n">path</span><span class="p">(</span><span class="s2">"dd/"</span><span class="p">,</span> <span class="n">views</span><span class="o">.</span><span class="n">debug_dump</span><span class="p">),</span>
 <a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="p">]</span>
 </code></pre></div>
 <p><code>/dd/</code> را باز کنید.</p>
@@ -1211,6 +1241,7 @@
 
 
                 
+
               </article>
             </div>
           
