@@ -2,23 +2,17 @@
 :root{--md-text-font:"Timeless Sans",Estedad;--md-code-font:"IBM Plex Mono"}
 [data-md-color-scheme] {
   --ink:#21201c;--sub:#63635e;--edge:#e9e8e6;--surface:#fff;--soft:#f9f9f8;
-  --python:#306998;--md-primary-fg-color:var(--surface);--md-primary-bg-color:var(--ink);--md-primary-bg-color--light:var(--sub);
+  --python:var(--link-color);--md-primary-fg-color:var(--surface);--md-primary-bg-color:var(--ink);--md-primary-bg-color--light:var(--sub);
   --md-default-fg-color:var(--ink);--md-default-fg-color--light:var(--sub);--md-typeset-color:var(--sub);--md-default-bg-color:var(--surface);
   --md-accent-fg-color:var(--python);--md-typeset-a-color:var(--python);--md-code-bg-color:var(--soft);--md-code-fg-color:var(--ink);
   --md-footer-bg-color:var(--soft);--md-footer-bg-color--dark:var(--soft);--md-footer-fg-color:var(--ink);--md-footer-fg-color--light:var(--sub);--md-footer-fg-color--lighter:var(--sub)
 }
 [data-md-color-scheme=slate],.dark body:has(.journal .intro){
-  --ink:#eeeeec;--sub:#b5b3ad;--edge:#2a2a28;--surface:#111110;--soft:#191918;--python:#83bffe
+  --ink:#eeeeec;--sub:#b5b3ad;--edge:#2a2a28;--surface:#111110;--soft:#191918
 }
 body:has(.journal .intro) :is(.md-header,.md-sidebar,.md-footer,.md-content__button){display:none}
 body:has(.journal .intro) .md-main__inner{max-width:736px}
 body:has(.journal .intro) .md-content__inner{padding:24px 18px}
-body:has(.journal .intro) .journal{--accent:#306998}
-.journal .intro .browse{background:#306998}
-.journal .intro .browse:hover{background:#1e496c}
-.journal .launch span{color:#306998}
-.journal .filters button[aria-pressed=true]{border-color:#f1c335}
-.journal .launch a:hover{background:#f4f8fc}
 .md-header,.md-header--shadow{box-shadow:none;border-bottom:1px solid var(--edge);background:var(--soft)}
 .md-header__inner{height:63px;max-width:none;padding-inline:24px}
 .md-header__title{font-weight:500;letter-spacing:-.01em;font-size:14px;color:var(--sub)}
@@ -87,7 +81,7 @@ body:has(.journal .intro) .journal{--accent:#306998}
  .md-typeset .highlight{margin-inline:0}
 }
 .md-header__source .md-source__repository{font-size:0;max-width:none;min-width:0;padding:0}
-.md-header__source .md-source__repository::before{content:'GitHub ↗';font:500 14px/32px 'Timeless Sans',sans-serif}
+.md-header__source .md-source__repository::before{content:'GitHub';font:500 14px/1 'Timeless Sans',sans-serif}
 .md-header__source .md-source{max-width:none;width:auto}
 .md-sidebar--secondary{margin-inline:0}
 .md-content__inner{width:100%}
