@@ -1,12 +1,40 @@
 {% extends "base.html" %}
-{# The i18n plugin supplies per-page language links. Material assumes site roots
-   and otherwise tries to fetch a separate sitemap for every article. #}
+{% set journal = page and page.file.name == "index" %}
+{% set fa = config.theme.language == "fa" %}
 {% block site_meta %}
   {% for line in super().splitlines() if 'rel="alternate"' not in line %}
     {{ line | safe }}
   {% endfor %}
 {% endblock %}
-{% block content %}
-  <a class="library-back" href="https://ardavanshamroshan.github.io/#packages">{% if config.theme.language == 'fa' %}→ بسته‌ها{% else %}← All packages{% endif %}</a>
+{% block extrahead %}
+  {% if journal %}
+    <script>try{if(localStorage.getItem('vitepress-theme-appearance')==='dark')document.documentElement.classList.add('dark')}catch{}</script>
+    <script type="module">import {connect} from './{{ "library/controls.js" | url }}';connect()</script>
+  {% endif %}
+{% endblock %}
+{% block header %}
   {{ super() }}
+  {% if journal %}
+    <div class="journal" dir="{{ 'rtl' if fa else 'ltr' }}">
+      {% include "partials/journal-" ~ config.theme.language ~ ".html" %}
+    </div>
+  {% else %}
+    <nav class="package-tabs" aria-label="Python">
+      <a href="/#packages">{{ 'بسته‌ها' if fa else 'Packages' }}</a>
+      {% for project in ['pydd','pydump'] %}
+        <a href="/{{ project }}/{{ 'fa/' if fa else '' }}" {% if config.site_name == project %}aria-current="page"{% endif %}>{{ project }}</a>
+      {% endfor %}
+      <a href="{{ config.repo_url }}">GitHub</a>
+    </nav>
+  {% endif %}
+{% endblock %}
+{% block content %}
+  {% if journal %}
+    <section id="overview">
+      {{ super() | replace('<h1 ', '<h2 ') | replace('</h1>', '</h2>') }}
+    </section>
+  {% else %}
+    <nav class="package-crumb"><a href="/">{{ 'کتابخانهٔ توسعه‌دهنده' if fa else 'Developer library' }}</a><span>›</span><a href="/{{ config.site_name }}/{{ 'fa/' if fa else '' }}">{{ config.site_name }}</a><span>›</span><strong>{{ page.title }}</strong></nav>
+    {{ super() }}
+  {% endif %}
 {% endblock %}
