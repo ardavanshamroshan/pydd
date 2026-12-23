@@ -1,8 +1,12 @@
-# pydd
+# pydd { .py-name }
 
 **Dump and die for Python web apps.** HTML dumps in the browser during HTTP requests; terminal output everywhere else.
 
 Built on **[pydump](https://pypi.org/project/pydump-dd/)** — the terminal dump-and-die core.
+
+```bash
+python -m pip install pydd-web
+```
 
 <nav class="library-path" aria-label="Quick start">
   <a href="installation/"><small>01</small>Installation</a>

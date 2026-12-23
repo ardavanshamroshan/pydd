@@ -1,8 +1,12 @@
-# pydd
+# pydd { .py-name }
 
 **دامپ و توقف برای اپ‌های وب پایتون.** در درخواست HTTP خروجی HTML در مرورگر؛ در بقیه جاها خروجی ترمینال.
 
 بر پایه **[pydump](https://pypi.org/project/pydump-dd/)** — هستهٔ دامپ ترمینال.
+
+```bash
+python -m pip install pydd-web
+```
 
 <nav class="library-path" aria-label="شروع سریع">
   <a href="installation/"><small>01</small>نصب</a>

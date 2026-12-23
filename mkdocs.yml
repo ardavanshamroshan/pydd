@@ -30,12 +30,9 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
-  font:
-    text: Figtree
-    code: JetBrains Mono
+  font: false
   features:
     - navigation.tracking
-    - navigation.tabs
     - navigation.sections
     - navigation.expand
     - navigation.top
@@ -82,7 +79,6 @@ plugins:
             Changelog: تغییرات
 
 extra_css:
-  - stylesheets/nova.css
   - stylesheets/library.css
 
 markdown_extensions:
