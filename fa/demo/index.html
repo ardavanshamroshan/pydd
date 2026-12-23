@@ -1,6 +1,6 @@
 
 <!doctype html>
-<html lang="fa" class="no-js">
+<html lang="fa" dir="rtl" class="no-js">
   <head>
 
 
@@ -77,11 +77,7 @@
 
 
 
-      <link rel="stylesheet" href="../../library/site.min.css">
-
-      <link rel="stylesheet" href="../../stylesheets/library.css">
-
-      <link rel="stylesheet" href="../../library/compact.css">
+      <link rel="stylesheet" href="../../library/site.min.css?v=fa2">
 
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
 
@@ -89,12 +85,11 @@
 
 
 
-  <link rel="preload" href="/library/Estedad-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../library/marks/pydd.svg">
   <link rel="apple-touch-icon" href="../../library/marks/pydd-180.png">
 
     <script type="module">
-      import { syncHeading, setupPackageSearch } from './../../library/controls.js?v=fast1'
+      import { syncHeading, setupPackageSearch } from './../../library/controls.js?v=fa2'
       setupPackageSearch()
       syncHeading()
       window.addEventListener('hashchange', syncHeading)
@@ -198,6 +193,7 @@
     
       <a
         href="../../demo/"
+        lang="en" dir="ltr"
         rel="alternate" hreflang="en"
         class="mint-lang__btn"
         title="English"
@@ -205,6 +201,7 @@
     
       <a
         href="./"
+        lang="fa" dir="ltr"
         rel="alternate" hreflang="fa"
         class="mint-lang__btn mint-lang__btn--active"
         title="فارسی"
@@ -1028,9 +1025,9 @@
 
 
 <h1 id="_1">دمو<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
-<p>مثال‌های copy-paste برای اجرای محلی. همه با <code>dd()</code> <strong>HTTP 500</strong> می‌دهند — عادی است.</p>
-<h2 id="html">نمونه خروجی (HTML)<a class="headerlink" href="#html" title="Permanent link">&para;</a></h2>
-<p>باز کردن route دیباگ در مرورگر:</p>
+<p>مثال‌های <bdi dir="ltr">copy-paste</bdi> برای اجرای محلی. همه با <code>dd()</code> <strong><bdi dir="ltr">HTTP 500</bdi></strong> می‌دهند — عادی است.</p>
+<h2 id="html">نمونه خروجی (<bdi dir="ltr">HTML</bdi>)<a class="headerlink" href="#html" title="Permanent link">&para;</a></h2>
+<p>باز کردن <bdi dir="ltr">route</bdi> دیباگ در مرورگر:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>dict:4 [▼ // views.py:18
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  "id" =&gt; 1
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>  "author" =&gt; "Jane Doe"
@@ -1038,7 +1035,7 @@
 <a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>  "tags" =&gt; list:3 [▶]
 <a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>]
 </code></pre></div>
-<p>روی <code>list:3 [▶]</code> یا header کلیک کنید.</p>
+<p>روی <code>list:3 [▶]</code> یا <bdi dir="ltr">header</bdi> کلیک کنید.</p>
 <h2 id="_2">نمونه خروجی (ترمینال)<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
 <p>همان داده خارج از درخواست:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>dict:4 [
@@ -1051,8 +1048,8 @@
 <a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>] // script.py:10
 </code></pre></div>
 <hr />
-<h2 id="fastapi">دمو FastAPI<a class="headerlink" href="#fastapi" title="Permanent link">&para;</a></h2>
-<p><code>main.py</code>:</p>
+<h2 id="fastapi">دمو <bdi dir="ltr">FastAPI</bdi><a class="headerlink" href="#fastapi" title="Permanent link">&para;</a></h2>
+<p dir="ltr" lang="en"><code>main.py</code>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">fastapi</span><span class="w"> </span><span class="kn">import</span> <span class="n">FastAPI</span>
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pydd</span><span class="w"> </span><span class="kn">import</span> <span class="n">configure</span><span class="p">,</span> <span class="n">dd</span>
@@ -1077,8 +1074,8 @@
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="c1"># http://127.0.0.1:8000/demo</span>
 </code></pre></div>
 <hr />
-<h2 id="flask">دمو Flask<a class="headerlink" href="#flask" title="Permanent link">&para;</a></h2>
-<p><code>app.py</code>:</p>
+<h2 id="flask">دمو <bdi dir="ltr">Flask</bdi><a class="headerlink" href="#flask" title="Permanent link">&para;</a></h2>
+<p dir="ltr" lang="en"><code>app.py</code>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">flask</span><span class="w"> </span><span class="kn">import</span> <span class="n">Flask</span><span class="p">,</span> <span class="n">request</span>
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pydd</span><span class="w"> </span><span class="kn">import</span> <span class="n">configure</span><span class="p">,</span> <span class="n">dd</span>
@@ -1103,7 +1100,7 @@
 <a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>python<span class="w"> </span>app.py
 </code></pre></div>
 <hr />
-<h2 id="django">دمو Django<a class="headerlink" href="#django" title="Permanent link">&para;</a></h2>
+<h2 id="django">دمو <bdi dir="ltr">Django</bdi><a class="headerlink" href="#django" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="c1"># myapp/views.py</span>
 <a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pydd</span><span class="w"> </span><span class="kn">import</span> <span class="n">dd</span>
 <a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>
@@ -1113,15 +1110,15 @@
 <a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a>        <span class="s2">"GET"</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">request</span><span class="o">.</span><span class="n">GET</span><span class="p">),</span>
 <a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a>    <span class="p">})</span>
 </code></pre></div>
-<p>URL + middleware: <a href="../frameworks/django/">راهنمای Django</a>.</p>
+<p><bdi dir="ltr">URL + middleware</bdi>: <a href="../frameworks/django/">راهنمای <bdi dir="ltr">Django</bdi></a>.</p>
 <hr />
-<h2 id="cli">دمو CLI (فقط ترمینال)<a class="headerlink" href="#cli" title="Permanent link">&para;</a></h2>
+<h2 id="cli">دمو <bdi dir="ltr">CLI</bdi> (فقط ترمینال)<a class="headerlink" href="#cli" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pydd</span>
 <a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="n">dd</span><span class="p">({</span><span class="s2">"mode"</span><span class="p">:</span> <span class="s2">"terminal"</span><span class="p">})</span>  <span class="c1"># stderr، خروج 1</span>
 </code></pre></div>
-<p>یا pydump: <a href="https://ardavanshamroshan.github.io/pydump/fa/demo/">دمو pydump</a>.</p>
+<p>یا <bdi dir="ltr">pydump</bdi>: <a href="https://ardavanshamroshan.github.io/pydump/fa/demo/">دمو <bdi dir="ltr">pydump</bdi></a>.</p>
 <hr />
-<h2 id="boot-mode-fastapi">Boot mode (FastAPI)<a class="headerlink" href="#boot-mode-fastapi" title="Permanent link">&para;</a></h2>
+<h2 id="boot-mode-fastapi"><bdi dir="ltr">Boot mode</bdi> (<bdi dir="ltr">FastAPI</bdi>)<a class="headerlink" href="#boot-mode-fastapi" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">fastapi</span><span class="w"> </span><span class="kn">import</span> <span class="n">FastAPI</span>
 <a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pydd</span><span class="w"> </span><span class="kn">import</span> <span class="n">dd</span>
 <a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>
@@ -1139,16 +1136,16 @@
 </thead>
 <tbody>
 <tr>
-<td>PyPI</td>
-<td><a href="https://pypi.org/project/pydd-web/">pypi.org/project/pydd-web</a></td>
+<td dir="ltr" lang="en"><bdi dir="ltr">PyPI</bdi></td>
+<td dir="ltr" lang="en"><a href="https://pypi.org/project/pydd-web/"><bdi dir="ltr">pypi.org/project/pydd-web</bdi></a></td>
 </tr>
 <tr>
-<td>GitHub</td>
-<td><a href="https://github.com/ardavanshamroshan/pydd">github.com/ardavanshamroshan/pydd</a></td>
+<td dir="ltr" lang="en"><bdi dir="ltr">GitHub</bdi></td>
+<td dir="ltr" lang="en"><a href="https://github.com/ardavanshamroshan/pydd"><bdi dir="ltr">github.com/ardavanshamroshan/pydd</bdi></a></td>
 </tr>
 <tr>
-<td>دمو pydump</td>
-<td><a href="https://ardavanshamroshan.github.io/pydump/fa/demo/">ardavanshamroshan.github.io/pydump/fa/demo/</a></td>
+<td>دمو <bdi dir="ltr">pydump</bdi></td>
+<td dir="ltr" lang="en"><a href="https://ardavanshamroshan.github.io/pydump/fa/demo/"><bdi dir="ltr">ardavanshamroshan.github.io/pydump/fa/demo</bdi>/</a></td>
 </tr>
 </tbody>
 </table>

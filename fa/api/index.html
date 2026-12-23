@@ -1,6 +1,6 @@
 
 <!doctype html>
-<html lang="fa" class="no-js">
+<html lang="fa" dir="rtl" class="no-js">
   <head>
 
 
@@ -77,11 +77,7 @@
 
 
 
-      <link rel="stylesheet" href="../../library/site.min.css">
-
-      <link rel="stylesheet" href="../../stylesheets/library.css">
-
-      <link rel="stylesheet" href="../../library/compact.css">
+      <link rel="stylesheet" href="../../library/site.min.css?v=fa2">
 
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
 
@@ -89,12 +85,11 @@
 
 
 
-  <link rel="preload" href="/library/Estedad-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../library/marks/pydd.svg">
   <link rel="apple-touch-icon" href="../../library/marks/pydd-180.png">
 
     <script type="module">
-      import { syncHeading, setupPackageSearch } from './../../library/controls.js?v=fast1'
+      import { syncHeading, setupPackageSearch } from './../../library/controls.js?v=fa2'
       setupPackageSearch()
       syncHeading()
       window.addEventListener('hashchange', syncHeading)
@@ -198,6 +193,7 @@
     
       <a
         href="../../api/"
+        lang="en" dir="ltr"
         rel="alternate" hreflang="en"
         class="mint-lang__btn"
         title="English"
@@ -205,6 +201,7 @@
     
       <a
         href="./"
+        lang="fa" dir="ltr"
         rel="alternate" hreflang="fa"
         class="mint-lang__btn mint-lang__btn--active"
         title="فارسی"
@@ -1127,7 +1124,7 @@
   
 
 
-<h1 id="api">مرجع API<a class="headerlink" href="#api" title="Permanent link">&para;</a></h1>
+<h1 id="api">مرجع <bdi dir="ltr">API</bdi><a class="headerlink" href="#api" title="Permanent link">&para;</a></h1>
 <h2 id="_1">توابع عمومی<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1138,28 +1135,28 @@
 </thead>
 <tbody>
 <tr>
-<td><code>dd(*args, **kwargs)</code></td>
-<td>دامپ و توقف — HTML 500 در درخواست، boot، یا خروج ترمینال</td>
+<td dir="ltr" lang="en"><code>dd(*args, **kwargs)</code></td>
+<td>دامپ و توقف — <bdi dir="ltr">HTML 500</bdi> در درخواست، <bdi dir="ltr">boot</bdi>، یا خروج ترمینال</td>
 </tr>
 <tr>
-<td><code>dump(*args, **kwargs)</code></td>
-<td>دامپ روی stderr بدون توقف (در درخواست: فقط stderr)</td>
+<td dir="ltr" lang="en"><code>dump(*args, **kwargs)</code></td>
+<td>دامپ روی <bdi dir="ltr">stderr</bdi> بدون توقف (در درخواست: فقط <bdi dir="ltr">stderr</bdi>)</td>
 </tr>
 <tr>
-<td><code>render_html(*args, **kwargs)</code></td>
-<td>رشته HTML بدون raise</td>
+<td dir="ltr" lang="en"><code>render_html(*args, **kwargs)</code></td>
+<td>رشته <bdi dir="ltr">HTML</bdi> بدون <bdi dir="ltr">raise</bdi></td>
 </tr>
 <tr>
-<td><code>render_text(*args, **kwargs)</code></td>
-<td>رشته ترمینال via pydump</td>
+<td dir="ltr" lang="en"><code>render_text(*args, **kwargs)</code></td>
+<td>رشته ترمینال <bdi dir="ltr">via pydump</bdi></td>
 </tr>
 <tr>
-<td><code>configure(project_root=...)</code></td>
-<td>مسیر پایه برای tipهای <code>// file:line</code></td>
+<td dir="ltr" lang="en"><code>configure(project_root=...)</code></td>
+<td>مسیر پایه برای <bdi dir="ltr">tip</bdi>های <code>// file:line</code></td>
 </tr>
 <tr>
-<td><code>install_helpers()</code></td>
-<td>تزریق <code>dd</code>/<code>dump</code> آگاه از وب به builtins</td>
+<td dir="ltr" lang="en"><code>install_helpers()</code></td>
+<td>تزریق <code>dd</code>/<code>dump</code> آگاه از وب به <bdi dir="ltr">builtins</bdi></td>
 </tr>
 </tbody>
 </table>
@@ -1173,24 +1170,24 @@
 </thead>
 <tbody>
 <tr>
-<td><code>DdException</code></td>
-<td>در درخواست raise؛ <code>.html</code> برای handler فریم‌ورک</td>
+<td dir="ltr" lang="en"><code>DdException</code></td>
+<td>در درخواست <bdi dir="ltr">raise</bdi>؛ <code>.html</code> برای <bdi dir="ltr">handler</bdi> فریم‌ورک</td>
 </tr>
 <tr>
-<td><code>DumpNode</code></td>
-<td>گره درخت inspection pydump (re-export)</td>
+<td dir="ltr" lang="en"><code>DumpNode</code></td>
+<td>گره درخت <bdi dir="ltr">inspection pydump</bdi> (<bdi dir="ltr">re-export</bdi>)</td>
 </tr>
 <tr>
-<td><code>inspect_value(value)</code></td>
-<td>value → <code>DumpNode</code> (re-export)</td>
+<td dir="ltr" lang="en"><code>inspect_value(value)</code></td>
+<td dir="ltr" lang="en"><bdi dir="ltr">value</bdi> → <code>DumpNode</code> (<bdi dir="ltr">re-export</bdi>)</td>
 </tr>
 <tr>
-<td><code>pydump</code></td>
-<td>re-export ماژول pydump</td>
+<td dir="ltr" lang="en"><code>pydump</code></td>
+<td><bdi dir="ltr">re-export</bdi> ماژول <bdi dir="ltr">pydump</bdi></td>
 </tr>
 </tbody>
 </table>
-<h2 id="helper-integration">helperهای integration<a class="headerlink" href="#helper-integration" title="Permanent link">&para;</a></h2>
+<h2 id="helper-integration"><bdi dir="ltr">helper</bdi>های <bdi dir="ltr">integration</bdi><a class="headerlink" href="#helper-integration" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pydd.integrations</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n">install_fastapi</span><span class="p">,</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n">install_flask</span><span class="p">,</span>
@@ -1208,24 +1205,24 @@
 </thead>
 <tbody>
 <tr>
-<td><code>install_fastapi(app)</code></td>
-<td>middleware + handler روی یک app FastAPI</td>
+<td dir="ltr" lang="en"><code>install_fastapi(app)</code></td>
+<td><bdi dir="ltr">middleware + handler</bdi> روی یک <bdi dir="ltr">app FastAPI</bdi></td>
 </tr>
 <tr>
-<td><code>install_flask(app)</code></td>
-<td>hookهای Flask</td>
+<td dir="ltr" lang="en"><code>install_flask(app)</code></td>
+<td><bdi dir="ltr">hook</bdi>های <bdi dir="ltr">Flask</bdi></td>
 </tr>
 <tr>
-<td><code>install_django()</code></td>
-<td>no-op — middleware در settings</td>
+<td dir="ltr" lang="en"><code>install_django()</code></td>
+<td><bdi dir="ltr">no-op</bdi> — <bdi dir="ltr">middleware</bdi> در <bdi dir="ltr">settings</bdi></td>
 </tr>
 <tr>
-<td><code>PyddMiddleware</code></td>
-<td>کلاس middleware Django</td>
+<td dir="ltr" lang="en"><code>PyddMiddleware</code></td>
+<td>کلاس <bdi dir="ltr">middleware Django</bdi></td>
 </tr>
 <tr>
-<td><code>patch_fastapi()</code></td>
-<td>patch سراسری <code>FastAPI.__init__</code> (با <code>import pydd</code>)</td>
+<td dir="ltr" lang="en"><code>patch_fastapi()</code></td>
+<td><bdi dir="ltr">patch</bdi> سراسری <code>FastAPI.__init__</code> (با <code>import pydd</code>)</td>
 </tr>
 </tbody>
 </table>
@@ -1243,25 +1240,25 @@
 <h2 id="_3">چند مقدار<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">dd</span><span class="p">(</span><span class="n">user</span><span class="p">,</span> <span class="n">post</span><span class="p">,</span> <span class="n">filters</span><span class="o">=</span><span class="n">query_params</span><span class="p">)</span>
 </code></pre></div>
-<p>هر آرگومان positional و keyword بلوک دامپ جدا دارد.</p>
-<h2 id="tip">پیکربندی tip<a class="headerlink" href="#tip" title="Permanent link">&para;</a></h2>
+<p>هر آرگومان <bdi dir="ltr">positional</bdi> و <bdi dir="ltr">keyword</bdi> بلوک دامپ جدا دارد.</p>
+<h2 id="tip">پیکربندی <bdi dir="ltr">tip</bdi><a class="headerlink" href="#tip" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pydd</span><span class="w"> </span><span class="kn">import</span> <span class="n">configure</span>
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>
 <a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="n">configure</span><span class="p">(</span><span class="n">project_root</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="o">.</span><span class="n">parent</span><span class="p">)</span>
 </code></pre></div>
-<p>Tipها مسیر نسبی به <code>project_root</code>، مثلاً <code>// app/views.py:42</code>.</p>
-<h2 id="editor-and-linter">ویرایشگر و linter<a class="headerlink" href="#editor-and-linter" title="Permanent link">&para;</a></h2>
-<p>تزریق builtin در runtime کار می‌کند؛ analyzerها نیاز به تنظیم دارند.</p>
-<h3 id="ruff">Ruff<a class="headerlink" href="#ruff" title="Permanent link">&para;</a></h3>
+<p><bdi dir="ltr">Tip</bdi>ها مسیر نسبی به <code>project_root</code>، مثلاً <code>// app/views.py:42</code>.</p>
+<h2 id="editor-and-linter">ویرایشگر و <bdi dir="ltr">linter</bdi><a class="headerlink" href="#editor-and-linter" title="Permanent link">&para;</a></h2>
+<p>تزریق <bdi dir="ltr">builtin</bdi> در <bdi dir="ltr">runtime</bdi> کار می‌کند؛ <bdi dir="ltr">analyzer</bdi>ها نیاز به تنظیم دارند.</p>
+<h3 id="ruff"><bdi dir="ltr">Ruff</bdi><a class="headerlink" href="#ruff" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="k">[tool.ruff]</span>
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">builtins</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"dd"</span><span class="p">,</span><span class="w"> </span><span class="s2">"dump"</span><span class="p">]</span>
 </code></pre></div>
-<h3 id="pyright-pylance">Pyright / Pylance<a class="headerlink" href="#pyright-pylance" title="Permanent link">&para;</a></h3>
-<p>Import صریح:</p>
+<h3 id="pyright-pylance"><bdi dir="ltr">Pyright / Pylance</bdi><a class="headerlink" href="#pyright-pylance" title="Permanent link">&para;</a></h3>
+<p><bdi dir="ltr">Import</bdi> صریح:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pydd</span><span class="w"> </span><span class="kn">import</span> <span class="n">dd</span><span class="p">,</span> <span class="n">dump</span>
 </code></pre></div>
-<p>یا فقط type-check:</p>
+<p>یا فقط <bdi dir="ltr">type-check</bdi>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">TYPE_CHECKING</span>
 <a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
 <a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="k">if</span> <span class="n">TYPE_CHECKING</span><span class="p">:</span>
@@ -1269,11 +1266,11 @@
 <a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>
 <a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="n">dd</span><span class="p">(</span><span class="n">user</span><span class="p">)</span>
 </code></pre></div>
-<h3 id="pycharm">PyCharm<a class="headerlink" href="#pycharm" title="Permanent link">&para;</a></h3>
-<p>Inspections → Python → Unresolved references → ignored: <code>dd</code>, <code>dump</code></p>
+<h3 id="pycharm"><bdi dir="ltr">PyCharm</bdi><a class="headerlink" href="#pycharm" title="Permanent link">&para;</a></h3>
+<p dir="ltr" lang="en"><bdi dir="ltr">Inspections</bdi> → <bdi dir="ltr">Python</bdi> → <bdi dir="ltr">Unresolved references</bdi> → <bdi dir="ltr">ignored</bdi>: <code>dd</code>, <code>dump</code></p>
 <div class="admonition warning">
-<p class="admonition-title">Warning</p>
-<p><strong><code>typings/builtins.pyi</code> کامل نفرستید</strong> — typeshed را خراب می‌کند.</p>
+<p class="admonition-title" dir="ltr" lang="en"><bdi dir="ltr">Warning</bdi></p>
+<p><strong><code>typings/builtins.pyi</code> کامل نفرستید</strong> — <bdi dir="ltr">typeshed</bdi> را خراب می‌کند.</p>
 </div>
 <h2 id="_4">نسخه<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pydd</span>
@@ -1281,9 +1278,9 @@
 </code></pre></div>
 <h2 id="_5">لینک‌ها<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
 <ul>
-<li><a href="https://pypi.org/project/pydd-web/">PyPI — pydd-web</a></li>
-<li><a href="https://github.com/ardavanshamroshan/pydd">GitHub — pydd</a></li>
-<li><a href="https://ardavanshamroshan.github.io/pydump/fa/api/">API pydump</a></li>
+<li><a href="https://pypi.org/project/pydd-web/"><bdi dir="ltr">PyPI</bdi> — <bdi dir="ltr">pydd-web</bdi></a></li>
+<li><a href="https://github.com/ardavanshamroshan/pydd"><bdi dir="ltr">GitHub</bdi> — <bdi dir="ltr">pydd</bdi></a></li>
+<li><a href="https://ardavanshamroshan.github.io/pydump/fa/api/"><bdi dir="ltr">API pydump</bdi></a></li>
 </ul>
 
 

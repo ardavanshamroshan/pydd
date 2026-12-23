@@ -1,6 +1,6 @@
 
 <!doctype html>
-<html lang="fa" class="no-js">
+<html lang="fa" dir="rtl" class="no-js">
   <head>
 
 
@@ -77,11 +77,7 @@
 
 
 
-      <link rel="stylesheet" href="../../library/site.min.css">
-
-      <link rel="stylesheet" href="../../stylesheets/library.css">
-
-      <link rel="stylesheet" href="../../library/compact.css">
+      <link rel="stylesheet" href="../../library/site.min.css?v=fa2">
 
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
 
@@ -89,12 +85,11 @@
 
 
 
-  <link rel="preload" href="/library/Estedad-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../library/marks/pydd.svg">
   <link rel="apple-touch-icon" href="../../library/marks/pydd-180.png">
 
     <script type="module">
-      import { syncHeading, setupPackageSearch } from './../../library/controls.js?v=fast1'
+      import { syncHeading, setupPackageSearch } from './../../library/controls.js?v=fa2'
       setupPackageSearch()
       syncHeading()
       window.addEventListener('hashchange', syncHeading)
@@ -198,6 +193,7 @@
     
       <a
         href="../../installation/"
+        lang="en" dir="ltr"
         rel="alternate" hreflang="en"
         class="mint-lang__btn"
         title="English"
@@ -205,6 +201,7 @@
     
       <a
         href="./"
+        lang="fa" dir="ltr"
         rel="alternate" hreflang="fa"
         class="mint-lang__btn mint-lang__btn--active"
         title="فارسی"
@@ -1077,20 +1074,20 @@
 <thead>
 <tr>
 <th>مورد</th>
-<th>توزیع PyPI</th>
-<th>Import</th>
+<th>توزیع <bdi dir="ltr">PyPI</bdi></th>
+<th dir="ltr" lang="en"><bdi dir="ltr">Import</bdi></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>دامپ وب (این بسته)</td>
-<td><strong><code>pydd-web</code></strong></td>
-<td><code>import pydd</code></td>
+<td dir="ltr" lang="en"><strong><code>pydd-web</code></strong></td>
+<td dir="ltr" lang="en"><code>import pydd</code></td>
 </tr>
 <tr>
 <td>هسته ترمینال (وابستگی)</td>
-<td><strong><code>pydump-dd</code></strong></td>
-<td><code>import pydump</code></td>
+<td dir="ltr" lang="en"><strong><code>pydump-dd</code></strong></td>
+<td dir="ltr" lang="en"><code>import pydump</code></td>
 </tr>
 </tbody>
 </table>
@@ -1098,7 +1095,7 @@
 <h2 id="_3">نصب پایه<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span>pydd-web
 </code></pre></div>
-<h2 id="extra">extraهای فریم‌ورک<a class="headerlink" href="#extra" title="Permanent link">&para;</a></h2>
+<h2 id="extra"><bdi dir="ltr">extra</bdi>های فریم‌ورک<a class="headerlink" href="#extra" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"pydd-web[fastapi]"</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"pydd-web[flask]"</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"pydd-web[django]"</span>
@@ -1107,46 +1104,46 @@
 <table>
 <thead>
 <tr>
-<th>Extra</th>
+<th dir="ltr" lang="en"><bdi dir="ltr">Extra</bdi></th>
 <th>اضافه می‌کند</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>fastapi</code></td>
-<td>FastAPI &gt;= 0.100</td>
+<td dir="ltr" lang="en"><code>fastapi</code></td>
+<td dir="ltr" lang="en"><bdi dir="ltr">FastAPI</bdi> &gt;= 0.100</td>
 </tr>
 <tr>
-<td><code>flask</code></td>
-<td>Flask &gt;= 2.3</td>
+<td dir="ltr" lang="en"><code>flask</code></td>
+<td dir="ltr" lang="en"><bdi dir="ltr">Flask</bdi> &gt;= 2.3</td>
 </tr>
 <tr>
-<td><code>django</code></td>
-<td>Django &gt;= 4.2</td>
+<td dir="ltr" lang="en"><code>django</code></td>
+<td dir="ltr" lang="en"><bdi dir="ltr">Django</bdi> &gt;= 4.2</td>
 </tr>
 <tr>
-<td><code>all</code></td>
+<td dir="ltr" lang="en"><code>all</code></td>
 <td>هر سه فریم‌ورک</td>
 </tr>
 <tr>
-<td><code>dev</code></td>
-<td>pytest، httpx، fastapi[standard] (فقط توسعه)</td>
+<td dir="ltr" lang="en"><code>dev</code></td>
+<td><bdi dir="ltr">pytest</bdi>، <bdi dir="ltr">httpx</bdi>، <bdi dir="ltr">fastapi</bdi>[<bdi dir="ltr">standard</bdi>] (فقط توسعه)</td>
 </tr>
 </tbody>
 </table>
-<h2 id="pip">pip + محیط مجازی<a class="headerlink" href="#pip" title="Permanent link">&para;</a></h2>
+<h2 id="pip"><bdi dir="ltr">pip</bdi> + محیط مجازی<a class="headerlink" href="#pip" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">cd</span><span class="w"> </span>myapp
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>python<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="nb">source</span><span class="w"> </span>.venv/bin/activate<span class="w">        </span><span class="c1"># ویندوز: .venv\Scripts\activate</span>
 <a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>pip<span class="w"> </span>install<span class="w"> </span>pydd-web
 </code></pre></div>
-<h2 id="uv">uv<a class="headerlink" href="#uv" title="Permanent link">&para;</a></h2>
+<h2 id="uv"><bdi dir="ltr">uv</bdi><a class="headerlink" href="#uv" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nb">cd</span><span class="w"> </span>myapp
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>uv<span class="w"> </span>add<span class="w"> </span>pydd-web
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="c1"># یا با extra</span>
 <a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>uv<span class="w"> </span>add<span class="w"> </span><span class="s2">"pydd-web[fastapi]"</span>
 </code></pre></div>
-<p><code>pyproject.toml</code>:</p>
+<p dir="ltr" lang="en"><code>pyproject.toml</code>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="k">[project]</span>
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">dependencies</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span>
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="s2">"fastapi[standard]"</span><span class="p">,</span>
@@ -1157,10 +1154,10 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>uv<span class="w"> </span>run<span class="w"> </span>uvicorn<span class="w"> </span>main:app<span class="w"> </span>--reload
 </code></pre></div>
 <h2 id="_4">فقط ترمینال (بدون وب)<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
-<p>اگر فقط دامپ CLI/اسکریپت می‌خواهید، pydump را مستقیم نصب کنید:</p>
+<p>اگر فقط دامپ <bdi dir="ltr">CLI</bdi>/اسکریپت می‌خواهید، <bdi dir="ltr">pydump</bdi> را مستقیم نصب کنید:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>pip<span class="w"> </span>install<span class="w"> </span>pydump-dd
 </code></pre></div>
-<p><a href="https://ardavanshamroshan.github.io/pydump/">مستندات pydump</a>.</p>
+<p><a href="https://ardavanshamroshan.github.io/pydump/">مستندات <bdi dir="ltr">pydump</bdi></a>.</p>
 <h2 id="_5">نصب برای توسعه<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/ardavanshamroshan/pydd.git
 <a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="nb">cd</span><span class="w"> </span>pydd
@@ -1172,8 +1169,8 @@
 <h2 id="_6">نیازمندی‌ها<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>پایتون</strong> &gt;= 3.10</li>
-<li><strong>وابستگی runtime:</strong> <code>pydump-dd&gt;=0.2.4</code></li>
-<li>بسته‌های فریم‌ورک اختیاری‌اند مگر آن integration را استفاده کنید</li>
+<li><strong>وابستگی <bdi dir="ltr">runtime</bdi>:</strong> <code>pydump-dd&gt;=0.2.4</code></li>
+<li>بسته‌های فریم‌ورک اختیاری‌اند مگر آن <bdi dir="ltr">integration</bdi> را استفاده کنید</li>
 </ul>
 <h2 id="_7">تأیید نصب<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>python<span class="w"> </span>-c<span class="w"> </span><span class="s2">"import pydd; print(pydd.__version__)"</span>
@@ -1181,9 +1178,9 @@
 <p>خروجی مورد انتظار: <code>0.2.4</code> (یا نسخهٔ نصب‌شده).</p>
 <h2 id="_8">لینک‌ها<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>PyPI:</strong> <a href="https://pypi.org/project/pydd-web/">pypi.org/project/pydd-web</a></li>
-<li><strong>GitHub:</strong> <a href="https://github.com/ardavanshamroshan/pydd">github.com/ardavanshamroshan/pydd</a></li>
-<li><strong>Issues:</strong> <a href="https://github.com/ardavanshamroshan/pydd/issues">github.com/ardavanshamroshan/pydd/issues</a></li>
+<li><strong><bdi dir="ltr">PyPI</bdi>:</strong> <a href="https://pypi.org/project/pydd-web/"><bdi dir="ltr">pypi.org/project/pydd-web</bdi></a></li>
+<li><strong><bdi dir="ltr">GitHub</bdi>:</strong> <a href="https://github.com/ardavanshamroshan/pydd"><bdi dir="ltr">github.com/ardavanshamroshan/pydd</bdi></a></li>
+<li><strong><bdi dir="ltr">Issues</bdi>:</strong> <a href="https://github.com/ardavanshamroshan/pydd/issues"><bdi dir="ltr">github.com/ardavanshamroshan/pydd/issues</bdi></a></li>
 </ul>
 
 

@@ -1,6 +1,6 @@
 
 <!doctype html>
-<html lang="fa" class="no-js">
+<html lang="fa" dir="rtl" class="no-js">
   <head>
 
 
@@ -77,11 +77,7 @@
 
 
 
-      <link rel="stylesheet" href="../../library/site.min.css">
-
-      <link rel="stylesheet" href="../../stylesheets/library.css">
-
-      <link rel="stylesheet" href="../../library/compact.css">
+      <link rel="stylesheet" href="../../library/site.min.css?v=fa2">
 
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
 
@@ -89,12 +85,11 @@
 
 
 
-  <link rel="preload" href="/library/Estedad-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../library/marks/pydd.svg">
   <link rel="apple-touch-icon" href="../../library/marks/pydd-180.png">
 
     <script type="module">
-      import { syncHeading, setupPackageSearch } from './../../library/controls.js?v=fast1'
+      import { syncHeading, setupPackageSearch } from './../../library/controls.js?v=fa2'
       setupPackageSearch()
       syncHeading()
       window.addEventListener('hashchange', syncHeading)
@@ -198,6 +193,7 @@
     
       <a
         href="../../upgrade/"
+        lang="en" dir="ltr"
         rel="alternate" hreflang="en"
         class="mint-lang__btn"
         title="English"
@@ -205,6 +201,7 @@
     
       <a
         href="./"
+        lang="fa" dir="ltr"
         rel="alternate" hreflang="fa"
         class="mint-lang__btn mint-lang__btn--active"
         title="فارسی"
@@ -1250,16 +1247,16 @@
 
 
 <h1 id="_1">راهنمای ارتقا<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
-<p>ارتقای امن <strong>pydd-web</strong> و وابستگی <strong>pydump-dd</strong>.</p>
+<p>ارتقای امن <strong><bdi dir="ltr">pydd-web</bdi></strong> و وابستگی <strong><bdi dir="ltr">pydump-dd</bdi></strong>.</p>
 <h2 id="_2">نسخه فعلی<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
-<p><strong>0.2.4</strong> — PyPI: <a href="https://pypi.org/project/pydd-web/">pydd-web</a></p>
+<p dir="ltr" lang="en"><strong>0.2.4</strong> — <bdi dir="ltr">PyPI</bdi>: <a href="https://pypi.org/project/pydd-web/"><bdi dir="ltr">pydd-web</bdi></a></p>
 <h2 id="_3">ارتقای سریع<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span>-U<span class="w"> </span>pydd-web
 </code></pre></div>
-<p>با uv:</p>
+<p>با <bdi dir="ltr">uv</bdi>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>uv<span class="w"> </span>add<span class="w"> </span><span class="s2">"pydd-web&gt;=0.2.4"</span>
 </code></pre></div>
-<h2 id="pypi-022">تغییر نام PyPI (0.2.2)<a class="headerlink" href="#pypi-022" title="Permanent link">&para;</a></h2>
+<h2 id="pypi-022">تغییر نام <bdi dir="ltr">PyPI</bdi> (0.2.2)<a class="headerlink" href="#pypi-022" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -1270,36 +1267,36 @@
 <tbody>
 <tr>
 <td><code>pip install pydd</code> (نام قدیم)</td>
-<td><strong><code>pip install pydd-web</code></strong></td>
+<td dir="ltr" lang="en"><strong><code>pip install pydd-web</code></strong></td>
 </tr>
 <tr>
-<td>path محلی pydump</td>
-<td><strong><code>pydump-dd</code> از PyPI</strong></td>
+<td><bdi dir="ltr">path</bdi> محلی <bdi dir="ltr">pydump</bdi></td>
+<td><strong><code>pydump-dd</code> از <bdi dir="ltr">PyPI</bdi></strong></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Import عوض نشده:</strong> <code>import pydd</code></p>
+<p><strong><bdi dir="ltr">Import</bdi> عوض نشده:</strong> <code>import pydd</code></p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="gd">- pydd&gt;=0.2.1</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="gi">+ pydd-web&gt;=0.2.4</span>
 </code></pre></div>
-<p>pydump خودکار نصب می‌شود.</p>
+<p><bdi dir="ltr">pydump</bdi> خودکار نصب می‌شود.</p>
 <h2 id="023-024">0.2.3 → 0.2.4<a class="headerlink" href="#023-024" title="Permanent link">&para;</a></h2>
 <ul>
-<li>سایت مستندات + URLهای PyPI</li>
+<li>سایت مستندات + <bdi dir="ltr">URL</bdi>های <bdi dir="ltr">PyPI</bdi></li>
 <li>نیاز: <code>pydump-dd&gt;=0.2.4</code></li>
 <li>بدون تغییر کد</li>
 </ul>
 <h2 id="022-023">0.2.2 → 0.2.3<a class="headerlink" href="#022-023" title="Permanent link">&para;</a></h2>
 <ul>
-<li>مستندات نصب PyPI</li>
+<li>مستندات نصب <bdi dir="ltr">PyPI</bdi></li>
 <li>نیاز: <code>pydump-dd&gt;=0.2.3</code></li>
 </ul>
 <p>بدون تغییر کد.</p>
 <h2 id="021-022">0.2.1 → 0.2.2<a class="headerlink" href="#021-022" title="Permanent link">&para;</a></h2>
 <h3 id="_4">اضافه<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
 <ul>
-<li>tipهای HTML: <code>$variable · kind · type</code></li>
-<li>فایل LICENSE MIT</li>
+<li><bdi dir="ltr">tip</bdi>های <bdi dir="ltr">HTML</bdi>: <code>$variable · kind · type</code></li>
+<li>فایل <bdi dir="ltr">LICENSE MIT</bdi></li>
 </ul>
 <h3 id="_5">تغییر<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
 <ul>
@@ -1312,26 +1309,26 @@
 <h2 id="020-021">0.2.0 → 0.2.1<a class="headerlink" href="#020-021" title="Permanent link">&para;</a></h2>
 <h3 id="_7">اضافه<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
 <ul>
-<li>builtins شبیه Laravel</li>
+<li><bdi dir="ltr">builtins</bdi> شبیه <bdi dir="ltr">Laravel</bdi></li>
 <li><code>install_helpers()</code></li>
 </ul>
 <h3 id="_8">رفع<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
 <ul>
-<li>boot دیگر مرورگر باز نمی‌کند</li>
+<li><bdi dir="ltr">boot</bdi> دیگر مرورگر باز نمی‌کند</li>
 <li><code>dd(var)</code> بیرون درخواست دیگر <code>last_app()</code> نمی‌گیرد</li>
-<li>جداسازی بصری چند دامپ HTML</li>
-<li>tipها در HTML و ترمینال</li>
+<li>جداسازی بصری چند دامپ <bdi dir="ltr">HTML</bdi></li>
+<li><bdi dir="ltr">tip</bdi>ها در <bdi dir="ltr">HTML</bdi> و ترمینال</li>
 </ul>
 <h3 id="_9">اقدام<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
-<p>در boot mode تب را دستی refresh کنید.</p>
-<h2 id="010-02x">0.1.0 → 0.2.x<a class="headerlink" href="#010-02x" title="Permanent link">&para;</a></h2>
+<p>در <bdi dir="ltr">boot mode</bdi> تب را دستی <bdi dir="ltr">refresh</bdi> کنید.</p>
+<h2 id="010-02x">0.1.0 → 0.2.<bdi dir="ltr">x</bdi><a class="headerlink" href="#010-02x" title="Permanent link">&para;</a></h2>
 <ol>
 <li><code>pip install pydd-web</code></li>
-<li><code>import pydd</code> در entrypoint FastAPI (یا Flask/Django)</li>
+<li><code>import pydd</code> در <bdi dir="ltr">entrypoint FastAPI</bdi> (یا <bdi dir="ltr">Flask/Django</bdi>)</li>
 <li><code>print()</code> دیباگ → <code>dd()</code></li>
 </ol>
-<h2 id="pin">pin نسخه<a class="headerlink" href="#pin" title="Permanent link">&para;</a></h2>
-<p>در production از <code>dd()</code> استفاده نکنید. برای dev:</p>
+<h2 id="pin"><bdi dir="ltr">pin</bdi> نسخه<a class="headerlink" href="#pin" title="Permanent link">&para;</a></h2>
+<p>در <bdi dir="ltr">production</bdi> از <code>dd()</code> استفاده نکنید. برای <bdi dir="ltr">dev</bdi>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="s2">"pydd-web&gt;=0.2.4,&lt;0.3"</span>
 </code></pre></div>
 <h2 id="_10">عیب‌یابی<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
@@ -1344,29 +1341,29 @@
 </thead>
 <tbody>
 <tr>
-<td><code>ModuleNotFoundError: pydd</code></td>
+<td dir="ltr" lang="en"><code>ModuleNotFoundError: pydd</code></td>
 <td><strong><code>pydd-web</code></strong> نصب کنید</td>
 </tr>
 <tr>
-<td>tip به <code>pydd/api.py</code></td>
+<td><bdi dir="ltr">tip</bdi> به <code>pydd/api.py</code></td>
 <td>ارتقا به &gt;= 0.2.1</td>
 </tr>
 <tr>
-<td>دامپ HTML ادغام</td>
+<td>دامپ <bdi dir="ltr">HTML</bdi> ادغام</td>
 <td>&gt;= 0.2.1</td>
 </tr>
 <tr>
-<td>بدون <code>$variable</code> در tip</td>
-<td>pydump &gt;= 0.2.2</td>
+<td>بدون <code>$variable</code> در <bdi dir="ltr">tip</bdi></td>
+<td dir="ltr" lang="en"><bdi dir="ltr">pydump</bdi> &gt;= 0.2.2</td>
 </tr>
 </tbody>
 </table>
 <h2 id="_11">لینک‌ها<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="../changelog/">تغییرات</a></li>
-<li><a href="https://pypi.org/project/pydd-web/">PyPI — pydd-web</a></li>
-<li><a href="https://github.com/ardavanshamroshan/pydd/releases">Releaseهای GitHub</a></li>
-<li><a href="https://ardavanshamroshan.github.io/pydump/fa/upgrade/">راهنمای ارتقای pydump</a></li>
+<li><a href="https://pypi.org/project/pydd-web/"><bdi dir="ltr">PyPI</bdi> — <bdi dir="ltr">pydd-web</bdi></a></li>
+<li><a href="https://github.com/ardavanshamroshan/pydd/releases"><bdi dir="ltr">Release</bdi>های <bdi dir="ltr">GitHub</bdi></a></li>
+<li><a href="https://ardavanshamroshan.github.io/pydump/fa/upgrade/">راهنمای ارتقای <bdi dir="ltr">pydump</bdi></a></li>
 </ul>
 
 

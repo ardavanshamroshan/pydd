@@ -1,6 +1,6 @@
 
 <!doctype html>
-<html lang="fa" class="no-js">
+<html lang="fa" dir="rtl" class="no-js">
   <head>
 
 
@@ -77,11 +77,7 @@
 
 
 
-      <link rel="stylesheet" href="../../library/site.min.css">
-
-      <link rel="stylesheet" href="../../stylesheets/library.css">
-
-      <link rel="stylesheet" href="../../library/compact.css">
+      <link rel="stylesheet" href="../../library/site.min.css?v=fa2">
 
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
 
@@ -89,12 +85,11 @@
 
 
 
-  <link rel="preload" href="/library/Estedad-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../library/marks/pydd.svg">
   <link rel="apple-touch-icon" href="../../library/marks/pydd-180.png">
 
     <script type="module">
-      import { syncHeading, setupPackageSearch } from './../../library/controls.js?v=fast1'
+      import { syncHeading, setupPackageSearch } from './../../library/controls.js?v=fa2'
       setupPackageSearch()
       syncHeading()
       window.addEventListener('hashchange', syncHeading)
@@ -198,6 +193,7 @@
     
       <a
         href="../../getting-started/"
+        lang="en" dir="ltr"
         rel="alternate" hreflang="en"
         class="mint-lang__btn"
         title="English"
@@ -205,6 +201,7 @@
     
       <a
         href="./"
+        lang="fa" dir="ltr"
         rel="alternate" hreflang="fa"
         class="mint-lang__btn mint-lang__btn--active"
         title="فارسی"
@@ -1028,20 +1025,20 @@
 
 
 <h1 id="_1">شروع سریع<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
-<p>این راهنما شما را در کمتر از پنج دقیقه به یک دامپ HTML در FastAPI می‌رساند.</p>
+<p>این راهنما شما را در کمتر از پنج دقیقه به یک دامپ <bdi dir="ltr">HTML</bdi> در <bdi dir="ltr">FastAPI</bdi> می‌رساند.</p>
 <h2 id="_2">پیش‌نیاز<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
 <ul>
 <li>پایتون <strong>۳.۱۰+</strong></li>
-<li>یک فریم‌ورک وب (FastAPI، Flask یا Django)</li>
+<li>یک فریم‌ورک وب (<bdi dir="ltr">FastAPI</bdi>، <bdi dir="ltr">Flask</bdi> یا <bdi dir="ltr">Django</bdi>)</li>
 </ul>
 <h2 id="_3">۱. نصب<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span>pydd-web
 </code></pre></div>
-<p>برای FastAPI با وابستگی‌های سرور:</p>
+<p>برای <bdi dir="ltr">FastAPI</bdi> با وابستگی‌های سرور:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"pydd-web[fastapi]"</span>
 </code></pre></div>
-<p>راهنمای کامل <a href="../installation/">نصب</a> برای pip، uv و extraهای فریم‌ورک.</p>
-<h2 id="fastapi">۲. اپ حداقلی FastAPI<a class="headerlink" href="#fastapi" title="Permanent link">&para;</a></h2>
+<p>راهنمای کامل <a href="../installation/">نصب</a> برای <bdi dir="ltr">pip</bdi>، <bdi dir="ltr">uv</bdi> و <bdi dir="ltr">extra</bdi>های فریم‌ورک.</p>
+<h2 id="fastapi">۲. اپ حداقلی <bdi dir="ltr">FastAPI</bdi><a class="headerlink" href="#fastapi" title="Permanent link">&para;</a></h2>
 <p>فایل <code>main.py</code>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">fastapi</span><span class="w"> </span><span class="kn">import</span> <span class="n">FastAPI</span>
@@ -1060,29 +1057,29 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>uvicorn<span class="w"> </span>main:app<span class="w"> </span>--reload
 </code></pre></div>
 <h2 id="_5">۴. فراخوانی دامپ<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
-<p>در مرورگر <a href="http://127.0.0.1:8000/debug">http://127.0.0.1:8000/debug</a> را باز کنید.</p>
+<p>در مرورگر <a href="http://127.0.0.1:8000/debug"><bdi dir="ltr">http</bdi>://127.0.0.1:8000<bdi dir="ltr">/debug</bdi></a> را باز کنید.</p>
 <p>باید ببینید:</p>
 <ul>
-<li>وضعیت HTTP <strong>500</strong> (عادی است — <code>dd()</code> درخواست را متوقف می‌کند)</li>
-<li><strong>دامپ HTML تعاملی</strong> با تم تیره و باز/بسته کردن دادهٔ تو در تو</li>
-<li>خط tip مثل <code>// main.py:14 · user · container · dict</code></li>
+<li>وضعیت <bdi dir="ltr">HTTP</bdi> <strong>500</strong> (عادی است — <code>dd()</code> درخواست را متوقف می‌کند)</li>
+<li><strong>دامپ <bdi dir="ltr">HTML</bdi> تعاملی</strong> با تم تیره و باز/بسته کردن دادهٔ تو در تو</li>
+<li>خط <bdi dir="ltr">tip</bdi> مثل <code>// main.py:14 · user · container · dict</code></li>
 </ul>
-<h2 id="globals-laravel">۵. globals شبیه Laravel (اختیاری)<a class="headerlink" href="#globals-laravel" title="Permanent link">&para;</a></h2>
-<p>به‌جای <code>from pydd import dd</code> می‌توانید از builtins استفاده کنید:</p>
+<h2 id="globals-laravel">۵. <bdi dir="ltr">globals</bdi> شبیه <bdi dir="ltr">Laravel</bdi> (اختیاری)<a class="headerlink" href="#globals-laravel" title="Permanent link">&para;</a></h2>
+<p>به‌جای <code>from pydd import dd</code> می‌توانید از <bdi dir="ltr">builtins</bdi> استفاده کنید:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pydd</span>  <span class="c1"># یک‌بار، مثلاً در main.py</span>
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="c1"># در هر ماژول دیگر — بدون import</span>
 <a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="n">dd</span><span class="p">(</span><span class="n">some_value</span><span class="p">)</span>
 </code></pre></div>
 <div class="admonition note">
-<p class="admonition-title">ویرایشگر / linter</p>
-<p>Ruff و type checkerها builtins تزریق‌شده را نمی‌بینند. <code>[tool.ruff] builtins = ["dd", "dump"]</code> اضافه کنید یا import صریح. <a href="../api/#editor-and-linter">مرجع API — تنظیم ویرایشگر</a>.</p>
+<p class="admonition-title">ویرایشگر / <bdi dir="ltr">linter</bdi></p>
+<p><bdi dir="ltr">Ruff</bdi> و <bdi dir="ltr">type checker</bdi>ها <bdi dir="ltr">builtins</bdi> تزریق‌شده را نمی‌بینند. <code>[tool.ruff] builtins = ["dd", "dump"]</code> اضافه کنید یا <bdi dir="ltr">import</bdi> صریح. <a href="../api/#editor-and-linter">مرجع <bdi dir="ltr">API</bdi> — تنظیم ویرایشگر</a>.</p>
 </div>
 <h2 id="_6">گام بعد<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
 <ul>
-<li><a href="../frameworks/fastapi/">راهنمای FastAPI</a> — boot mode، تأیید، TestClient</li>
-<li><a href="../frameworks/flask/">راهنمای Flask</a> — <code>install_flask(app)</code></li>
-<li><a href="../frameworks/django/">راهنمای Django</a> — middleware</li>
+<li><a href="../frameworks/fastapi/">راهنمای <bdi dir="ltr">FastAPI</bdi></a> — <bdi dir="ltr">boot mode</bdi>، تأیید، <bdi dir="ltr">TestClient</bdi></li>
+<li><a href="../frameworks/flask/">راهنمای <bdi dir="ltr">Flask</bdi></a> — <code>install_flask(app)</code></li>
+<li><a href="../frameworks/django/">راهنمای <bdi dir="ltr">Django</bdi></a> — <bdi dir="ltr">middleware</bdi></li>
 <li><a href="../demo/">دمو</a> — مثال‌های آماده برای همه فریم‌ورک‌ها</li>
 <li><a href="../features/">امکانات</a> — فهرست کامل قابلیت‌ها</li>
 </ul>
@@ -1096,16 +1093,16 @@
 </thead>
 <tbody>
 <tr>
-<td>PyPI</td>
-<td><a href="https://pypi.org/project/pydd-web/">pypi.org/project/pydd-web</a></td>
+<td dir="ltr" lang="en"><bdi dir="ltr">PyPI</bdi></td>
+<td dir="ltr" lang="en"><a href="https://pypi.org/project/pydd-web/"><bdi dir="ltr">pypi.org/project/pydd-web</bdi></a></td>
 </tr>
 <tr>
-<td>GitHub</td>
-<td><a href="https://github.com/ardavanshamroshan/pydd">github.com/ardavanshamroshan/pydd</a></td>
+<td dir="ltr" lang="en"><bdi dir="ltr">GitHub</bdi></td>
+<td dir="ltr" lang="en"><a href="https://github.com/ardavanshamroshan/pydd"><bdi dir="ltr">github.com/ardavanshamroshan/pydd</bdi></a></td>
 </tr>
 <tr>
-<td>مستندات pydump</td>
-<td><a href="https://ardavanshamroshan.github.io/pydump/">ardavanshamroshan.github.io/pydump</a></td>
+<td>مستندات <bdi dir="ltr">pydump</bdi></td>
+<td dir="ltr" lang="en"><a href="https://ardavanshamroshan.github.io/pydump/"><bdi dir="ltr">ardavanshamroshan.github.io/pydump</bdi></a></td>
 </tr>
 </tbody>
 </table>

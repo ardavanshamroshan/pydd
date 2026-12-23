@@ -1,6 +1,6 @@
 
 <!doctype html>
-<html lang="fa" class="no-js">
+<html lang="fa" dir="rtl" class="no-js">
   <head>
 
 
@@ -77,11 +77,7 @@
 
 
 
-      <link rel="stylesheet" href="../../../library/site.min.css">
-
-      <link rel="stylesheet" href="../../../stylesheets/library.css">
-
-      <link rel="stylesheet" href="../../../library/compact.css">
+      <link rel="stylesheet" href="../../../library/site.min.css?v=fa2">
 
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
 
@@ -89,12 +85,11 @@
 
 
 
-  <link rel="preload" href="/library/Estedad-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../../library/marks/pydd.svg">
   <link rel="apple-touch-icon" href="../../../library/marks/pydd-180.png">
 
     <script type="module">
-      import { syncHeading, setupPackageSearch } from './../../../library/controls.js?v=fast1'
+      import { syncHeading, setupPackageSearch } from './../../../library/controls.js?v=fa2'
       setupPackageSearch()
       syncHeading()
       window.addEventListener('hashchange', syncHeading)
@@ -198,6 +193,7 @@
     
       <a
         href="../../../frameworks/django/"
+        lang="en" dir="ltr"
         rel="alternate" hreflang="en"
         class="mint-lang__btn"
         title="English"
@@ -205,6 +201,7 @@
     
       <a
         href="./"
+        lang="fa" dir="ltr"
         rel="alternate" hreflang="fa"
         class="mint-lang__btn mint-lang__btn--active"
         title="فارسی"
@@ -1005,8 +1002,8 @@
   
 
 
-<h1 id="django">Django<a class="headerlink" href="#django" title="Permanent link">&para;</a></h1>
-<p>Django از <strong><code>PyddMiddleware</code></strong> در <code>MIDDLEWARE</code> استفاده می‌کند. boot mode هنوز نیست.</p>
+<h1 id="django"><bdi dir="ltr">Django</bdi><a class="headerlink" href="#django" title="Permanent link">&para;</a></h1>
+<p><bdi dir="ltr">Django</bdi> از <strong><code>PyddMiddleware</code></strong> در <code>MIDDLEWARE</code> استفاده می‌کند. <bdi dir="ltr">boot mode</bdi> هنوز نیست.</p>
 <h2 id="_1">نصب و اجرا<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"pydd-web[django]"</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>python<span class="w"> </span>manage.py<span class="w"> </span>migrate
@@ -1027,7 +1024,7 @@
 <a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="p">]</span>
 </code></pre></div>
 <p><code>PyddMiddleware</code> را نزدیک انتهای لیست بگذارید.</p>
-<h2 id="view">Viewها<a class="headerlink" href="#view" title="Permanent link">&para;</a></h2>
+<h2 id="view"><bdi dir="ltr">View</bdi>ها<a class="headerlink" href="#view" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="c1"># debugapp/views.py</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">django.http</span><span class="w"> </span><span class="kn">import</span> <span class="n">HttpResponse</span>
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pydd</span><span class="w"> </span><span class="kn">import</span> <span class="n">dd</span>
@@ -1042,7 +1039,7 @@
 <a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>        <span class="s2">"user"</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="n">request</span><span class="o">.</span><span class="n">user</span><span class="p">),</span>
 <a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>    <span class="p">})</span>
 </code></pre></div>
-<h2 id="url">URLها<a class="headerlink" href="#url" title="Permanent link">&para;</a></h2>
+<h2 id="url"><bdi dir="ltr">URL</bdi>ها<a class="headerlink" href="#url" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1"># debugapp/urls.py</span>
 <a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">django.urls</span><span class="w"> </span><span class="kn">import</span> <span class="n">path</span>
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">.</span><span class="w"> </span><span class="kn">import</span> <span class="n">views</span>
@@ -1053,16 +1050,16 @@
 <a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="p">]</span>
 </code></pre></div>
 <p><code>/dd/</code> را باز کنید.</p>
-<h2 id="middleware">middleware چه می‌کند<a class="headerlink" href="#middleware" title="Permanent link">&para;</a></h2>
-<p><code>PyddMiddleware.__call__</code>:</p>
+<h2 id="middleware"><bdi dir="ltr">middleware</bdi> چه می‌کند<a class="headerlink" href="#middleware" title="Permanent link">&para;</a></h2>
+<p dir="ltr" lang="en"><code>PyddMiddleware.__call__</code>:</p>
 <ol>
-<li>پرچم in-request</li>
+<li>پرچم <bdi dir="ltr">in-request</bdi></li>
 <li><code>get_response(request)</code></li>
 <li><code>DdException</code> → <code>HttpResponse(html, status=500)</code></li>
-<li>reset در <code>finally</code></li>
+<li><bdi dir="ltr">reset</bdi> در <code>finally</code></li>
 </ol>
-<p><code>process_exception</code> برای سازگاری با الگوهای قدیمی Django مانده.</p>
-<h2 id="globals-laravel">globals شبیه Laravel<a class="headerlink" href="#globals-laravel" title="Permanent link">&para;</a></h2>
+<p><code>process_exception</code> برای سازگاری با الگوهای قدیمی <bdi dir="ltr">Django</bdi> مانده.</p>
+<h2 id="globals-laravel"><bdi dir="ltr">globals</bdi> شبیه <bdi dir="ltr">Laravel</bdi><a class="headerlink" href="#globals-laravel" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1"># settings.py یا wsgi.py</span>
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pydd</span>
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>
@@ -1073,8 +1070,8 @@
 <ul>
 <li><a href="../../getting-started/">شروع سریع</a></li>
 <li><a href="../../demo/">دمو</a></li>
-<li><a href="https://pypi.org/project/pydd-web/">PyPI — pydd-web</a></li>
-<li><a href="https://github.com/ardavanshamroshan/pydd">GitHub — pydd</a></li>
+<li><a href="https://pypi.org/project/pydd-web/"><bdi dir="ltr">PyPI</bdi> — <bdi dir="ltr">pydd-web</bdi></a></li>
+<li><a href="https://github.com/ardavanshamroshan/pydd"><bdi dir="ltr">GitHub</bdi> — <bdi dir="ltr">pydd</bdi></a></li>
 </ul>
 
 
