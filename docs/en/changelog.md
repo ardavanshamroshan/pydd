@@ -7,7 +7,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 ## [0.2.4] - 2026-08-12
 
 ### Added
-- Bilingual documentation site (English + فارسی) on GitHub Pages — FastAPI / Flask / Django guides
+- Bilingual documentation site (English + <bdi lang="fa" dir="rtl">فارسی</bdi>) on GitHub Pages — FastAPI / Flask / Django guides
 
 ### Changed
 - Project URLs: Homepage / Documentation → https://ardavanshamroshan.github.io/pydd/
