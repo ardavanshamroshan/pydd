@@ -11,10 +11,10 @@
   <link rel="apple-touch-icon" href="{{ ('library/marks/' ~ config.site_name ~ '-180.png') | url }}">
   {% if journal %}
     <script>try{if(localStorage.getItem('vitepress-theme-appearance')==='dark')document.documentElement.classList.add('dark')}catch{}</script>
-    <script type="module">import {connect} from './{{ "library/controls.js" | url }}?v=paths';connect()</script>
+    <script type="module">import {connect} from './{{ "library/controls.js" | url }}?v=actions';connect()</script>
   {% elif page %}
     <script type="module">
-      import { syncHeading } from './{{ "library/controls.js" | url }}?v=paths'
+      import { syncHeading } from './{{ "library/controls.js" | url }}?v=actions'
       syncHeading()
       window.addEventListener('hashchange', syncHeading)
     </script>
@@ -27,7 +27,7 @@
       {% include "partials/journal-" ~ config.theme.language ~ ".html" %}
     </div>
   {% else %}
-    <nav class="package-tabs" aria-label="Python">
+    <nav class="package-tabs" data-project="{{ config.site_name }}" aria-label="Python">
       <a href="/#packages">{{ 'بسته‌ها' if fa else 'Packages' }}</a>
       {% for project in ['pydd','pydump'] %}
         <a href="/{{ project }}/{{ 'fa/' if fa else '' }}" {% if config.site_name == project %}aria-current="page"{% endif %}>{{ project }}</a>
