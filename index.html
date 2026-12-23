@@ -87,7 +87,7 @@
   <link rel="apple-touch-icon" href="library/marks/pydd-180.png">
 
     <script>try{if(localStorage.getItem('vitepress-theme-appearance')==='dark')document.documentElement.classList.add('dark')}catch{}</script>
-    <script type="module">import {connect} from './library/controls.js?v=language';connect()</script>
+    <script type="module">import {connect} from './library/controls.js?v=directory';connect()</script>
 
 
   </head>
@@ -267,7 +267,19 @@
       <a class="skip" href="#topics" target="_self">Skip to content</a>
   <header class="mast"><nav class="wrap mast-inner" aria-label="Main navigation">
     <a class="brand" href="/" target="_self"><img src="/pydd/library/marks/pydd.svg" width="24" height="24" alt="">Developer library</a>
-    <div class="nav-links"><a href="/#learning" target="_self">Courses</a><a href="/#packages" target="_self">Packages</a><a href="/#docs" target="_self">Guides</a></div>
+    <div class="nav-links"><details class="explore-menu">
+    <summary class="site-link">Explore<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m2 4 4 4 4-4"/></svg></summary>
+    <div class="explore-panel"><div>
+      <p>Courses <span class="item-count">4</span></p>
+      <a href="/database-engineering-fundumentals/" target="_self"><img width="17" height="17" src="/library/marks/data.svg" alt=""><bdi>Database Engineering</bdi></a><a href="/system-design/" target="_self"><img width="17" height="17" src="/library/marks/systems.svg" alt=""><bdi>System Design</bdi></a><a href="/designpatterns/" target="_self"><img width="17" height="17" src="/library/marks/patterns.svg" alt=""><bdi>Design Patterns</bdi></a><a href="/ai-skills/" target="_self"><img width="17" height="17" src="/library/marks/ai.svg" alt=""><bdi>AI Skills</bdi></a>
+    </div><div>
+      <p>Packages <span class="item-count">3</span></p>
+      <a href="/filament-file-explorer/" target="_self"><img width="17" height="17" src="/library/marks/filament.svg" alt=""><bdi>Filament File Explorer</bdi></a><a href="/pydd/" target="_self"><img width="17" height="17" src="/library/marks/pydd.svg" alt=""><bdi>pydd</bdi></a><a href="/pydump/" target="_self"><img width="17" height="17" src="/library/marks/pydump.svg" alt=""><bdi>pydump</bdi></a>
+    </div></div>
+  </details>
+  <a class="site-link" href="/system-design/interview/" target="_self">Interview Q&A</a>
+  <a class="site-link" href="/#about" target="_self">About</a>
+  </div>
     <div class="nav-actions">
       <button class="open-search" type="button" aria-label="Search" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true"><circle cx="11.25" cy="11.25" r="6.25"/><path d="M15.66 15.66 19 19"/></svg><span class="search-text">Search</span><kbd dir="ltr" aria-hidden="true"><span>⌘</span>K</kbd></button>
       <details class="languages">
@@ -303,54 +315,70 @@
       <span>API</span><b>Find a function</b>
     </a></nav>
     <div class="filters" role="group" aria-label="All topics">
-      <button type="button" data-filter="all" aria-pressed="true">All topics</button>
-      <button type="button" data-filter="start" aria-pressed="false">Setup</button><button type="button" data-filter="examples" aria-pressed="false">Examples</button><button type="button" data-filter="frameworks-list" aria-pressed="false">Frameworks</button><button type="button" data-filter="reference" aria-pressed="false">Reference</button>
+      <button type="button" data-filter="all" aria-pressed="true" aria-controls="topics"><span class="filter-label">All topics</span> <span class="item-count">10</span></button>
+      <button type="button" data-filter="start" aria-pressed="false" aria-controls="topics"><span class="filter-label">Setup</span> <span class="item-count">2</span></button><button type="button" data-filter="examples" aria-pressed="false" aria-controls="topics"><span class="filter-label">Examples</span> <span class="item-count">2</span></button><button type="button" data-filter="frameworks-list" aria-pressed="false" aria-controls="topics"><span class="filter-label">Frameworks</span> <span class="item-count">3</span></button><button type="button" data-filter="reference" aria-pressed="false" aria-controls="topics"><span class="filter-label">Reference</span> <span class="item-count">3</span></button>
     </div>
+
     <section class="archive" id="topics" aria-labelledby="archive-title">
-      <div class="archive-head"><h2 id="archive-title">Python guides</h2><span>In reading order <b aria-hidden="true">↓</b></span></div>
-      <ol class="topics"><li id="start" data-group="start" data-tone="pydd"><a target="_self" href="installation/">
-        <span class="sequence">01</span><div class="topic-copy"><h3>Installation</h3>
-        <p>Install the package in your Python environment.</p></div><span class="group-name">Setup</span>
-        <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="start" data-tone="pydd"><a target="_self" href="getting-started/">
-        <span class="sequence">02</span><div class="topic-copy"><h3>First example</h3>
-        <p>Inspect a value and see where execution stops.</p></div><span class="group-name">Setup</span>
-        <span class="row-arrow" aria-hidden="true"></span></a></li><li id="examples" data-group="examples" data-tone="pydd"><a target="_self" href="features/">
-        <span class="sequence">03</span><div class="topic-copy"><h3>Features</h3>
-        <p>Compare the output for different Python objects.</p></div><span class="group-name">Examples</span>
-        <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="examples" data-tone="pydd"><a target="_self" href="demo/">
-        <span class="sequence">04</span><div class="topic-copy"><h3>Live demo</h3>
-        <p>Explore a sample dump and its nested values.</p></div><span class="group-name">Examples</span>
-        <span class="row-arrow" aria-hidden="true"></span></a></li><li id="frameworks-list" data-group="frameworks-list" data-tone="pydd"><a target="_self" href="frameworks/fastapi/">
-        <span class="sequence">05</span><div class="topic-copy"><h3>FastAPI</h3>
-        <p>Inspect a request in FastAPI.</p></div><span class="group-name">Frameworks</span>
-        <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="frameworks-list" data-tone="pydd"><a target="_self" href="frameworks/flask/">
-        <span class="sequence">06</span><div class="topic-copy"><h3>Flask</h3>
-        <p>Inspect a request in Flask.</p></div><span class="group-name">Frameworks</span>
-        <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="frameworks-list" data-tone="pydd"><a target="_self" href="frameworks/django/">
-        <span class="sequence">07</span><div class="topic-copy"><h3>Django</h3>
-        <p>Inspect a request in Django.</p></div><span class="group-name">Frameworks</span>
-        <span class="row-arrow" aria-hidden="true"></span></a></li><li id="reference" data-group="reference" data-tone="pydd"><a target="_self" href="api/">
-        <span class="sequence">08</span><div class="topic-copy"><h3>API reference</h3>
-        <p>Look up the available functions and options.</p></div><span class="group-name">Reference</span>
-        <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="reference" data-tone="pydd"><a target="_self" href="upgrade/">
-        <span class="sequence">09</span><div class="topic-copy"><h3>Upgrade guide</h3>
-        <p>Update an existing project.</p></div><span class="group-name">Reference</span>
-        <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="reference" data-tone="pydd"><a target="_self" href="changelog/">
-        <span class="sequence">10</span><div class="topic-copy"><h3>Changelog</h3>
-        <p>See what changed between releases.</p></div><span class="group-name">Reference</span>
-        <span class="row-arrow" aria-hidden="true"></span></a></li></ol>
+      <div class="archive-head">
+        <h2 aria-live="polite"><span id="archive-title">Python guides</span> <span class="item-count">10</span></h2>
+        <span>In reading order <b aria-hidden="true">↓</b></span>
+      </div>
+      <section class="topic-group" id="start" aria-label="Setup">
+        <p class="section-label"><span class="section-dot" aria-hidden="true"></span>Setup <span class="item-count">2</span></p>
+        <ol class="topics" start="1"><li data-group="start" data-tone="pydd"><a target="_self" href="installation/">
+          <span class="sequence">01</span><div class="topic-copy"><h3>Installation</h3>
+          <p>Install the package in your Python environment.</p></div><span class="group-name">Setup</span>
+          <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="start" data-tone="pydd"><a target="_self" href="getting-started/">
+          <span class="sequence">02</span><div class="topic-copy"><h3>First example</h3>
+          <p>Inspect a value and see where execution stops.</p></div><span class="group-name">Setup</span>
+          <span class="row-arrow" aria-hidden="true"></span></a></li></ol>
+      </section><section class="topic-group" id="examples" aria-label="Examples">
+        <p class="section-label"><span class="section-dot" aria-hidden="true"></span>Examples <span class="item-count">2</span></p>
+        <ol class="topics" start="3"><li data-group="examples" data-tone="pydd"><a target="_self" href="features/">
+          <span class="sequence">03</span><div class="topic-copy"><h3>Features</h3>
+          <p>Compare the output for different Python objects.</p></div><span class="group-name">Examples</span>
+          <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="examples" data-tone="pydd"><a target="_self" href="demo/">
+          <span class="sequence">04</span><div class="topic-copy"><h3>Live demo</h3>
+          <p>Explore a sample dump and its nested values.</p></div><span class="group-name">Examples</span>
+          <span class="row-arrow" aria-hidden="true"></span></a></li></ol>
+      </section><section class="topic-group" id="frameworks-list" aria-label="Frameworks">
+        <p class="section-label"><span class="section-dot" aria-hidden="true"></span>Frameworks <span class="item-count">3</span></p>
+        <ol class="topics" start="5"><li data-group="frameworks-list" data-tone="pydd"><a target="_self" href="frameworks/fastapi/">
+          <span class="sequence">05</span><div class="topic-copy"><h3>FastAPI</h3>
+          <p>Inspect a request in FastAPI.</p></div><span class="group-name">Frameworks</span>
+          <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="frameworks-list" data-tone="pydd"><a target="_self" href="frameworks/flask/">
+          <span class="sequence">06</span><div class="topic-copy"><h3>Flask</h3>
+          <p>Inspect a request in Flask.</p></div><span class="group-name">Frameworks</span>
+          <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="frameworks-list" data-tone="pydd"><a target="_self" href="frameworks/django/">
+          <span class="sequence">07</span><div class="topic-copy"><h3>Django</h3>
+          <p>Inspect a request in Django.</p></div><span class="group-name">Frameworks</span>
+          <span class="row-arrow" aria-hidden="true"></span></a></li></ol>
+      </section><section class="topic-group" id="reference" aria-label="Reference">
+        <p class="section-label"><span class="section-dot" aria-hidden="true"></span>Reference <span class="item-count">3</span></p>
+        <ol class="topics" start="8"><li data-group="reference" data-tone="pydd"><a target="_self" href="api/">
+          <span class="sequence">08</span><div class="topic-copy"><h3>API reference</h3>
+          <p>Look up the available functions and options.</p></div><span class="group-name">Reference</span>
+          <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="reference" data-tone="pydd"><a target="_self" href="upgrade/">
+          <span class="sequence">09</span><div class="topic-copy"><h3>Upgrade guide</h3>
+          <p>Update an existing project.</p></div><span class="group-name">Reference</span>
+          <span class="row-arrow" aria-hidden="true"></span></a></li><li data-group="reference" data-tone="pydd"><a target="_self" href="changelog/">
+          <span class="sequence">10</span><div class="topic-copy"><h3>Changelog</h3>
+          <p>See what changed between releases.</p></div><span class="group-name">Reference</span>
+          <span class="row-arrow" aria-hidden="true"></span></a></li></ol>
+      </section>
     </section>
-    <section class="featured" aria-labelledby="features-title"><h2 class="section-label" id="features-title"><span class="section-dot" aria-hidden="true"></span>Featured lessons</h2>
-  <div class="feature-grid"><article class="feature" data-tone="data"><a target="_self" href="/database-engineering-fundumentals/fundamentals/02-acid">
-    <img class="cover" src="/library/transactions.webp" width="960" height="484" loading="lazy" decoding="async" alt="">
-    <div class="card-copy"><span class="category">Database Engineering</span><h3>Trace a transfer</h3>
-    <p>Roll back a debit and check both balances.</p><span class="read">Read lesson</span></div></a></article><article class="feature" data-tone="systems"><a target="_self" href="/system-design/labs/notification">
-    <img class="cover" src="/library/outbox.webp" width="960" height="484" loading="lazy" decoding="async" alt="">
-    <div class="card-copy"><span class="category">System Design</span><h3>Retry a notification</h3>
-    <p>Reproduce a duplicate delivery with Python and SQLite.</p><span class="read">Read lesson</span></div></a></article><article class="feature" data-tone="ai"><a target="_self" href="/ai-skills/skills/laravel-quality">
-    <img class="cover" src="/library/refactoring.webp" width="960" height="484" loading="lazy" decoding="async" alt="">
-    <div class="card-copy"><span class="category">AI Skills</span><h3>Review a Laravel change</h3>
-    <p>Find repeated queries in a pull request with Laravel Quality.</p><span class="read">Read lesson</span></div></a></article></div></section>
+    <section class="featured" aria-labelledby="features-title"><h2 class="section-label" id="features-title"><span class="section-dot" aria-hidden="true"></span>Featured lessons <span class="item-count">3</span></h2>
+  <div class="feature-grid"><article class="feature" data-tone="data"><a target="_self" href="/database-engineering-fundumentals/fundamentals/04-indexing">
+    <img class="cover" src="/library/btree.webp" width="960" height="484" loading="lazy" decoding="async" alt="">
+    <div class="card-copy"><span class="category">Database Engineering</span><h3>Find 40 unpaid invoices</h3>
+    <p>Compare PostgreSQL query plans before and after adding a partial index.</p><span class="read">Read lesson</span></div></a></article><article class="feature" data-tone="systems"><a target="_self" href="/system-design/design/architecture-styles">
+    <img class="cover" src="/library/modules.webp" width="960" height="484" loading="lazy" decoding="async" alt="">
+    <div class="card-copy"><span class="category">System Design</span><h3>When to split a monolith</h3>
+    <p>Learn which changes justify moving a module into a separate service.</p><span class="read">Read lesson</span></div></a></article><article class="feature" data-tone="ai"><a target="_self" href="/ai-skills/workflows/ui-pipeline">
+    <img class="cover" src="/library/channels.webp" width="960" height="484" loading="lazy" decoding="async" alt="">
+    <div class="card-copy"><span class="category">AI Skills</span><h3>From mockup to working UI</h3>
+    <p>Turn a reference design into code and check the result on desktop and mobile.</p><span class="read">Read lesson</span></div></a></article></div></section>
   </div><footer class="wrap foot"><a target="_self" href="/#about">© Ardavan Shamroshan</a><a href="https://ardavanshamroshan.ir/">Portfolio ↗</a><button class="switch-theme">Switch theme</button><button class="to-top">Back to top ↑</button></footer>
     </div>
 
@@ -1277,10 +1305,15 @@
     
     
     
+
+
+
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.tracking", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.tabs.link", "toc.follow"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
+
+
     
       <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
       

@@ -11,14 +11,22 @@
   <link rel="apple-touch-icon" href="{{ ('library/marks/' ~ config.site_name ~ '-180.png') | url }}">
   {% if journal %}
     <script>try{if(localStorage.getItem('vitepress-theme-appearance')==='dark')document.documentElement.classList.add('dark')}catch{}</script>
-    <script type="module">import {connect} from '{{ "./" if page else "" }}{{ "library/controls.js" | url }}?v=language';connect()</script>
+    <script type="module">import {connect} from '{{ "./" if page else "" }}{{ "library/controls.js" | url }}?v=directory';connect()</script>
   {% else %}
     <script type="module">
-      import { syncHeading, setupPackageSearch } from '{{ "./" if page else "" }}{{ "library/controls.js" | url }}?v=language'
+      import { syncHeading, setupPackageSearch } from '{{ "./" if page else "" }}{{ "library/controls.js" | url }}?v=directory'
       setupPackageSearch()
       syncHeading()
       window.addEventListener('hashchange', syncHeading)
     </script>
+  {% endif %}
+{% endblock %}
+{% block config %}
+  {# On the index the hash belongs to the filter, not the article scroll tracker. #}
+  {% if journal %}
+    {{ super() | replace(features | tojson, features | reject('equalto', 'navigation.tracking') | list | tojson) }}
+  {% else %}
+    {{ super() }}
   {% endif %}
 {% endblock %}
 {% block header %}
