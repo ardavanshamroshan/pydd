@@ -7,14 +7,15 @@
   {% endfor %}
 {% endblock %}
 {% block extrahead %}
+  <link rel="preload" href="/library/{{ 'Estedad-Variable' if fa else 'TimelessSans-Medium-B9ojBKWm' }}.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" type="image/svg+xml" sizes="any" href="{{ ('library/marks/' ~ config.site_name ~ '.svg') | url }}">
   <link rel="apple-touch-icon" href="{{ ('library/marks/' ~ config.site_name ~ '-180.png') | url }}">
   {% if journal %}
     <script>try{if(localStorage.getItem('vitepress-theme-appearance')==='dark')document.documentElement.classList.add('dark')}catch{}</script>
-    <script type="module">import {connect} from '{{ "./" if page else "" }}{{ "library/controls.js" | url }}?v=directory';connect()</script>
+    <script type="module">import {connect} from '{{ "./" if page else "" }}{{ "library/controls.js" | url }}?v=fast1';connect()</script>
   {% else %}
     <script type="module">
-      import { syncHeading, setupPackageSearch } from '{{ "./" if page else "" }}{{ "library/controls.js" | url }}?v=directory'
+      import { syncHeading, setupPackageSearch } from '{{ "./" if page else "" }}{{ "library/controls.js" | url }}?v=fast1'
       setupPackageSearch()
       syncHeading()
       window.addEventListener('hashchange', syncHeading)
