@@ -81,6 +81,11 @@
 
 
 
+
+    <script>try{if(localStorage.getItem('vitepress-theme-appearance')==='dark')document.documentElement.classList.add('dark')}catch{}</script>
+    <script type="module">import {connect} from './../library/controls.js';connect()</script>
+
+
   </head>
   
   
@@ -110,6 +115,7 @@
     </div>
     
     
+
       
 
 
@@ -252,6 +258,73 @@
   
 </header>
     
+
+    <div class="journal" dir="rtl">
+      <a class="skip" href="#topics" target="_self">پرش به محتوا</a>
+  <header class="mast"><nav class="wrap mast-inner" aria-label="Main navigation">
+    <a class="brand" href="/" target="_self"><img src="/library/docs-mark.svg" width="24" height="24" alt="">کتابخانهٔ توسعه‌دهنده</a>
+    <div class="nav-links"><a href="/#learning" target="_self">دوره‌ها</a><a href="/#packages" target="_self">بسته‌ها</a><a href="/#docs" target="_self">راهنماها</a></div>
+    <div class="nav-actions">
+      <button class="open-search" type="button" aria-label="Search" aria-haspopup="dialog"><span class="lens" aria-hidden="true"></span><span class="search-text">جستجو</span></button>
+      <a class="language" target="_self" href="../" hreflang="en" lang="en">English</a>
+      <a class="study" href="https://github.com/ardavanshamroshan/pydd">GitHub <span aria-hidden="true">→</span></a>
+    </div>
+  </nav></header><div class="wrap frame">
+    <section class="intro"><div><h1>pydd<span>.</span></h1><p>اشیای پایتون را هنگام درخواست FastAPI، Flask یا Django در مرورگر یا ترمینال بررسی کنید.</p></div><a class="browse" target="_self" href="installation/">شروع کنید <span aria-hidden="true">→</span></a></section>
+    <nav class="launch" aria-label="Starting points"><a href="installation/" target="_self"><span>نصب</span><b>نصب pydd</b></a><a href="getting-started/" target="_self"><span>Python</span><b>اولین نمونه</b></a><a href="#overview" target="_self"><span>نمونه‌ها</span><b>مشاهدهٔ خروجی</b></a><a href="api/" target="_self"><span>API</span><b>جستجوی تابع</b></a></nav>
+    <div class="filters" role="group" aria-label="همهٔ موضوعات">
+      <button type="button" data-filter="all" aria-pressed="true">همهٔ موضوعات</button>
+      <button type="button" data-filter="start" aria-pressed="false">نصب</button><button type="button" data-filter="examples" aria-pressed="false">نمونه‌ها</button><button type="button" data-filter="frameworks-list" aria-pressed="false">فریم‌ورک‌ها</button><button type="button" data-filter="reference" aria-pressed="false">مرجع</button>
+    </div>
+    <section class="archive" id="topics" aria-labelledby="archive-title">
+      <div class="archive-head"><h2 id="archive-title">راهنماهای پایتون</h2><span>به ترتیب مطالعه <b aria-hidden="true">↓</b></span></div>
+      <ol class="topics"><li id="start" data-group="start"><a target="_self" href="installation/">
+        <span class="sequence">01</span><div class="topic-copy"><h3>نصب</h3>
+        <p>بسته را در محیط پایتون نصب کنید.</p></div><span class="group-name">نصب</span>
+        <span class="row-arrow" aria-hidden="true">↖</span></a></li><li data-group="start"><a target="_self" href="getting-started/">
+        <span class="sequence">02</span><div class="topic-copy"><h3>اولین مثال</h3>
+        <p>مقدار را بررسی کنید و ببینید اجرای برنامه کجا متوقف می‌شود.</p></div><span class="group-name">نصب</span>
+        <span class="row-arrow" aria-hidden="true">↖</span></a></li><li id="examples" data-group="examples"><a target="_self" href="features/">
+        <span class="sequence">03</span><div class="topic-copy"><h3>امکانات</h3>
+        <p>نمایش انواع داده در پایتون را مقایسه کنید.</p></div><span class="group-name">نمونه‌ها</span>
+        <span class="row-arrow" aria-hidden="true">↖</span></a></li><li data-group="examples"><a target="_self" href="demo/">
+        <span class="sequence">04</span><div class="topic-copy"><h3>نمایش زنده</h3>
+        <p>مقادیر تودرتو را در خروجی نمونه ببینید.</p></div><span class="group-name">نمونه‌ها</span>
+        <span class="row-arrow" aria-hidden="true">↖</span></a></li><li id="frameworks-list" data-group="frameworks-list"><a target="_self" href="frameworks/fastapi/">
+        <span class="sequence">05</span><div class="topic-copy"><h3>FastAPI</h3>
+        <p>بررسی درخواست در FastAPI</p></div><span class="group-name">فریم‌ورک‌ها</span>
+        <span class="row-arrow" aria-hidden="true">↖</span></a></li><li data-group="frameworks-list"><a target="_self" href="frameworks/flask/">
+        <span class="sequence">06</span><div class="topic-copy"><h3>Flask</h3>
+        <p>بررسی درخواست در Flask</p></div><span class="group-name">فریم‌ورک‌ها</span>
+        <span class="row-arrow" aria-hidden="true">↖</span></a></li><li data-group="frameworks-list"><a target="_self" href="frameworks/django/">
+        <span class="sequence">07</span><div class="topic-copy"><h3>Django</h3>
+        <p>بررسی درخواست در Django</p></div><span class="group-name">فریم‌ورک‌ها</span>
+        <span class="row-arrow" aria-hidden="true">↖</span></a></li><li id="reference" data-group="reference"><a target="_self" href="api/">
+        <span class="sequence">08</span><div class="topic-copy"><h3>مرجع API</h3>
+        <p>توابع و تنظیمات را ببینید.</p></div><span class="group-name">مرجع</span>
+        <span class="row-arrow" aria-hidden="true">↖</span></a></li><li data-group="reference"><a target="_self" href="upgrade/">
+        <span class="sequence">09</span><div class="topic-copy"><h3>راهنمای ارتقا</h3>
+        <p>یک پروژهٔ موجود را به‌روز کنید.</p></div><span class="group-name">مرجع</span>
+        <span class="row-arrow" aria-hidden="true">↖</span></a></li><li data-group="reference"><a target="_self" href="changelog/">
+        <span class="sequence">10</span><div class="topic-copy"><h3>تغییرات</h3>
+        <p>تغییرات نسخه‌ها را ببینید.</p></div><span class="group-name">مرجع</span>
+        <span class="row-arrow" aria-hidden="true">↖</span></a></li></ol>
+    </section>
+    <section class="featured" aria-labelledby="features-title"><h2 class="section-label" id="features-title"><span class="section-dot" aria-hidden="true"></span>درس‌های منتخب</h2>
+  <div class="feature-grid"><article class="feature"><a target="_self" href="/database-engineering-fundumentals/fundamentals/02-acid">
+    <img class="cover" src="/library/transactions.webp" width="960" height="484" loading="lazy" decoding="async" alt="">
+    <div class="card-copy"><span class="category">مهندسی پایگاه داده</span><h3>انتقال وجه</h3>
+    <p>موجودی دو حساب را بعد از بازگردانی تراکنش بررسی کنید.</p><span class="read">مطالعهٔ درس <b aria-hidden="true">↗</b></span></div></a></article><article class="feature"><a target="_self" href="/system-design/fa/labs/notification">
+    <img class="cover" src="/library/outbox.webp" width="960" height="484" loading="lazy" decoding="async" alt="">
+    <div class="card-copy"><span class="category">طراحی سیستم</span><h3>ارسال دوبارهٔ یک پیام</h3>
+    <p>ارسال تکراری یک پیام را با پایتون و SQLite آزمایش کنید.</p><span class="read">مطالعهٔ درس <b aria-hidden="true">↗</b></span></div></a></article><article class="feature"><a target="_self" href="/ai-skills/fa/skills/laravel-quality">
+    <img class="cover" src="/library/refactoring.webp" width="960" height="484" loading="lazy" decoding="async" alt="">
+    <div class="card-copy"><span class="category">مهارت‌های AI</span><h3>بازبینی کد لاراول</h3>
+    <p>با Laravel Quality کوئری‌های تکراری را پیدا کنید.</p><span class="read">مطالعهٔ درس <b aria-hidden="true">↗</b></span></div></a></article></div></section>
+  </div><footer class="wrap foot"><a target="_self" href="/#about">© Ardavan Shamroshan</a><a href="https://ardavanshamroshan.ir/">نمونه‌کارها ↗</a><button class="switch-theme">تغییر پوسته</button><button class="to-top">بالای صفحه ↑</button></footer>
+    </div>
+
+
     <div class="md-container" data-md-component="container">
       
       
@@ -937,7 +1010,8 @@
               
               <article class="md-content__inner md-typeset">
                 
-  <a class="library-back" href="https://ardavanshamroshan.github.io/#packages">→ بسته‌ها</a>
+
+    <section id="overview">
 
                   
 
@@ -946,7 +1020,7 @@
   
 
 
-<h1 class="py-name" id="pydd">pydd<a class="headerlink" href="#pydd" title="Permanent link">&para;</a></h1>
+<h2 class="py-name" id="pydd">pydd<a class="headerlink" href="#pydd" title="Permanent link">&para;</a></h2>
 <p><strong>دامپ و توقف برای اپ‌های وب پایتون.</strong> در درخواست HTTP خروجی HTML در مرورگر؛ در بقیه جاها خروجی ترمینال.</p>
 <p>بر پایه <strong><a href="https://pypi.org/project/pydump-dd/">pydump</a></strong> — هستهٔ دامپ ترمینال.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>pydd-web
@@ -1097,6 +1171,8 @@
 
 
                 
+    </section>
+
 
               </article>
             </div>

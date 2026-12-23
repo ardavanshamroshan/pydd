@@ -1,0 +1,56 @@
+@import url("./home.css");
+@import url("./learning-paths.css");
+
+/* Only the reset used by the journal. Keep the host framework out of its type scale. */
+:where(.journal) :where(a,button,input,h1,h2,h3,p,section,nav,header,footer,main,div,ol,li,span,b,strong,form){
+  margin:0;padding:0;border:0 solid transparent;background:none;color:inherit;
+  font:inherit;letter-spacing:inherit;text-transform:none;text-align:inherit
+}
+.journal :where(b,strong){font-weight:bolder}
+:where(.journal) :where(img){display:block;max-width:100%}
+.journal .intro h1,.journal .archive-head h2,.journal .topic-copy h3{color:inherit}
+.journal .topics li[hidden],.journal .featured[hidden]{display:none}
+.journal .topics code{display:block;color:var(--muted);font:12px/1.6 'IBM Plex Mono',monospace;overflow-wrap:anywhere;margin-top:6px}
+.journal .foot{gap:16px;flex-wrap:wrap}
+.journal .foot button{font:inherit}
+.journal .foot button:hover{color:var(--accent)}
+.journal .foot button:last-child{margin-inline-start:auto}
+.journal .group-name{overflow-wrap:anywhere}
+.journal .intro>div,.journal .intro h1{min-width:0;overflow-wrap:anywhere}
+.journal .intro .browse span{color:inherit}
+.journal .brand img{border-radius:0}
+.journal .open-search{background:none;border:none}
+.journal .search-box input{width:0}
+.journal .search-box button,.journal .search-box input{background:transparent}
+.journal .author{display:flex;align-items:center;gap:24px;padding:32px var(--pad);border-block-start:1px solid var(--rule)}
+.journal .author img{border-radius:50%}
+.journal .author h2{font-size:22px;font-weight:550;letter-spacing:-.035em}
+.journal .author p{font-size:15px;max-width:70ch;color:var(--muted);margin:8px 0}
+.journal .links{display:flex;flex-wrap:wrap;gap:14px;font-size:14px}
+.journal .links a:hover{text-decoration:underline}
+.journal .author h2 span{color:var(--accent)}
+.journal [id]{scroll-margin-top:12px}
+:where(.journal) :where(.topics,.feature-grid) a:focus-visible{outline-offset:-2px}
+html.dark .journal{--paper:#111110;--ink:#eeeeec;--muted:#b5b3ad;--rule:#30302d;--accent:#ff715b}
+.dark .journal .launch span{color:var(--accent)}
+.dark .journal .brand img{filter:brightness(1.9)}
+.dark .journal :is(.results,.launch,.topics) a:hover{background:#242422}
+.dark .journal .study:hover{background:#c9c8c0}
+@media(max-width:680px){
+  .journal .author{align-items:flex-start;flex-direction:column}
+  .journal .intro h1{word-break:normal}
+}
+@media(max-width:390px){.journal .archive-head>span{max-width:110px}}
+body:has(div.journal){margin:0;background:#fff}
+html.dark body:has(div.journal){background:#111110;color-scheme:dark}
+dialog.journal.search-dialog{margin:min(14vh,100px) auto auto}
+dialog.journal.search-dialog:not([open]){display:none}
+.languages{position:relative}
+.languages summary{list-style:none;cursor:pointer}
+.languages summary::-webkit-details-marker{display:none}
+.languages>div{position:absolute;inset-inline-end:0;top:calc(100% + 10px);z-index:12;min-width:160px;padding:6px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);box-shadow:0 6px 24px #21201c14}
+.languages a{display:block;padding:7px 10px;text-align:right}
+.languages a:hover{text-decoration:underline}
+.journal .search-box{margin:0}
+.journal .archive-head h2{overflow-wrap:anywhere}
+@media(max-width:365px){.journal .mast-inner .nav-links{column-gap:18px}}
