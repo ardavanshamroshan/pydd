@@ -11,7 +11,13 @@
   <link rel="apple-touch-icon" href="{{ ('library/marks/' ~ config.site_name ~ '-180.png') | url }}">
   {% if journal %}
     <script>try{if(localStorage.getItem('vitepress-theme-appearance')==='dark')document.documentElement.classList.add('dark')}catch{}</script>
-    <script type="module">import {connect} from './{{ "library/controls.js" | url }}';connect()</script>
+    <script type="module">import {connect} from './{{ "library/controls.js" | url }}?v=paths';connect()</script>
+  {% elif page %}
+    <script type="module">
+      import { syncHeading } from './{{ "library/controls.js" | url }}?v=paths'
+      syncHeading()
+      window.addEventListener('hashchange', syncHeading)
+    </script>
   {% endif %}
 {% endblock %}
 {% block header %}
@@ -36,7 +42,7 @@
       {{ super() | replace('<h1 ', '<h2 ') | replace('</h1>', '</h2>') }}
     </section>
   {% else %}
-    <nav class="package-crumb"><a href="/">{{ 'کتابخانهٔ توسعه‌دهنده' if fa else 'Developer library' }}</a><span>›</span><a href="/{{ config.site_name }}/{{ 'fa/' if fa else '' }}">{{ config.site_name }}</a><span>›</span><strong>{{ page.title }}</strong></nav>
+    {% include "partials/trail-" ~ config.theme.language ~ ".html" %}
     {{ super() }}
   {% endif %}
 {% endblock %}
