@@ -13,8 +13,8 @@ theme:
   name: material
   custom_dir: docs/overrides
   language: en
-  logo: assets/images/logo-mark.png
-  favicon: assets/images/logo-mark.png
+  logo: library/marks/pydd.svg
+  favicon: library/marks/pydd-32.png
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -80,6 +80,7 @@ plugins:
 
 extra_css:
   - stylesheets/library.css
+  - library/compact.css
 
 markdown_extensions:
   - admonition
