@@ -78,6 +78,13 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="/pydd/library/marks/pydd.svg">
   <link rel="apple-touch-icon" href="/pydd/library/marks/pydd-180.png">
 
+    <script type="module">
+      import { syncHeading, setupPackageSearch } from '/pydd/library/controls.js?v=search'
+      setupPackageSearch()
+      syncHeading()
+      window.addEventListener('hashchange', syncHeading)
+    </script>
+
 
   </head>
   

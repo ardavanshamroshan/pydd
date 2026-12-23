@@ -91,7 +91,8 @@
   <link rel="apple-touch-icon" href="../library/marks/pydd-180.png">
 
     <script type="module">
-      import { syncHeading } from './../library/controls.js?v=actions'
+      import { syncHeading, setupPackageSearch } from './../library/controls.js?v=search'
+      setupPackageSearch()
       syncHeading()
       window.addEventListener('hashchange', syncHeading)
     </script>

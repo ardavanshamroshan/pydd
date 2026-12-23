@@ -11,10 +11,11 @@
   <link rel="apple-touch-icon" href="{{ ('library/marks/' ~ config.site_name ~ '-180.png') | url }}">
   {% if journal %}
     <script>try{if(localStorage.getItem('vitepress-theme-appearance')==='dark')document.documentElement.classList.add('dark')}catch{}</script>
-    <script type="module">import {connect} from './{{ "library/controls.js" | url }}?v=actions';connect()</script>
-  {% elif page %}
+    <script type="module">import {connect} from '{{ "./" if page else "" }}{{ "library/controls.js" | url }}?v=search';connect()</script>
+  {% else %}
     <script type="module">
-      import { syncHeading } from './{{ "library/controls.js" | url }}?v=actions'
+      import { syncHeading, setupPackageSearch } from '{{ "./" if page else "" }}{{ "library/controls.js" | url }}?v=search'
+      setupPackageSearch()
       syncHeading()
       window.addEventListener('hashchange', syncHeading)
     </script>
