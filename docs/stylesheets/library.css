@@ -1,4 +1,4 @@
-@import url("../library/library.css");
+/* The shared theme is loaded in parallel via extra_css. */
 :root{--md-text-font:"Timeless Sans",Estedad;--md-code-font:"IBM Plex Mono"}
 [data-md-color-scheme] {
   --ink:#21201c;--sub:#63635e;--edge:#e9e8e6;--surface:#fff;--soft:#f9f9f8;
@@ -92,3 +92,5 @@ body:has(.journal .intro) .md-content__inner{padding:24px 18px}
 @media(min-width:76.25em){.md-main__inner{display:grid;grid-template-columns:264px minmax(0,1fr) 264px}.md-content{grid-column:2;grid-row:1}.md-sidebar--primary{grid-column:1;grid-row:1}.md-sidebar--secondary{grid-column:3;grid-row:1}body:has(.journal .intro) .md-main__inner{display:block}}
 @media(min-width:96em){.md-main__inner{grid-template-columns:288px minmax(0,1fr) 288px}}
 .md-content > .md-content__inner.md-typeset{margin-inline:auto!important}
+
+.md-typeset img.doc-preview{max-width:100%;height:auto}

@@ -79,6 +79,7 @@ plugins:
             Changelog: تغییرات
 
 extra_css:
+  - library/site.min.css
   - stylesheets/library.css
   - library/compact.css
 

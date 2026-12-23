@@ -15,7 +15,7 @@ python -m pip install pydd-web
 </nav>
 
 <figure class="shot" markdown>
-![pydd HTML dump in the browser](../assets/images/pydd-dd-web-result.jpg)
+![pydd HTML dump in the browser](../assets/images/pydd-dd-web-result.jpg){ .doc-preview loading="lazy" decoding="async" width="1400" height="933" srcset="/pydd/assets/images/responsive/pydd-dd-web-result-480.webp 480w, /pydd/assets/images/responsive/pydd-dd-web-result-768.webp 768w, /pydd/assets/images/responsive/pydd-dd-web-result-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 700px" }
 <figcaption>Interactive HTML dump — FastAPI / Flask / Django</figcaption>
 </figure>
 
@@ -25,19 +25,19 @@ Jump to setup for your stack:
 
 <div class="grid cards fw-cards" markdown>
 
--   [![FastAPI](../assets/logos/fastapi.svg){ .fw-logo }](frameworks/fastapi.md)
+-   [![FastAPI](../assets/logos/fastapi.svg){ .fw-logo loading="lazy" decoding="async" }](frameworks/fastapi.md)
 
     **[FastAPI](frameworks/fastapi.md)**
 
     Auto-wired on `import pydd`
 
--   [![Flask](../assets/logos/flask.svg){ .fw-logo }](frameworks/flask.md)
+-   [![Flask](../assets/logos/flask.svg){ .fw-logo loading="lazy" decoding="async" }](frameworks/flask.md)
 
     **[Flask](frameworks/flask.md)**
 
     `install_flask(app)`
 
--   [![Django](../assets/logos/django.svg){ .fw-logo }](frameworks/django.md)
+-   [![Django](../assets/logos/django.svg){ .fw-logo loading="lazy" decoding="async" }](frameworks/django.md)
 
     **[Django](frameworks/django.md)**
 
@@ -97,17 +97,17 @@ Explicit import still works: `from pydd import dd, dump, render_html, render_tex
 ## Live preview
 
 <figure class="shot" markdown>
-![Multi-variable HTML dump](../assets/images/pydd-dd-web-result.jpg)
+![Multi-variable HTML dump](../assets/images/pydd-dd-web-result.jpg){ .doc-preview loading="lazy" decoding="async" width="1400" height="933" srcset="/pydd/assets/images/responsive/pydd-dd-web-result-480.webp 480w, /pydd/assets/images/responsive/pydd-dd-web-result-768.webp 768w, /pydd/assets/images/responsive/pydd-dd-web-result-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 700px" }
 <figcaption>Multiple vars — labeled panels in the browser</figcaption>
 </figure>
 
 <figure class="shot" markdown>
-![Single dict dump panel](../assets/images/pydd-dd-dict-panel.jpg)
+![Single dict dump panel](../assets/images/pydd-dd-dict-panel.jpg){ .doc-preview loading="lazy" decoding="async" width="1400" height="933" srcset="/pydd/assets/images/responsive/pydd-dd-dict-panel-480.webp 480w, /pydd/assets/images/responsive/pydd-dd-dict-panel-768.webp 768w, /pydd/assets/images/responsive/pydd-dd-dict-panel-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 700px" }
 <figcaption>Typed header, expandable tree, call-site tip</figcaption>
 </figure>
 
 <figure class="shot" markdown>
-![Terminal fallback via pydump](../assets/images/pydump-dd-terminal-result.jpg)
+![Terminal fallback via pydump](../assets/images/pydump-dd-terminal-result.jpg){ .doc-preview loading="lazy" decoding="async" width="1400" height="933" srcset="/pydd/assets/images/responsive/pydump-dd-terminal-result-480.webp 480w, /pydd/assets/images/responsive/pydump-dd-terminal-result-768.webp 768w, /pydd/assets/images/responsive/pydump-dd-terminal-result-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 700px" }
 <figcaption>Outside HTTP — same data via pydump in the terminal</figcaption>
 </figure>
 

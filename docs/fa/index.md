@@ -15,7 +15,7 @@ python -m pip install pydd-web
 </nav>
 
 <figure class="shot" markdown>
-![دامپ HTML در مرورگر](../assets/images/pydd-dd-web-result.jpg)
+![دامپ HTML در مرورگر](../assets/images/pydd-dd-web-result.jpg){ .doc-preview loading="lazy" decoding="async" width="1400" height="933" srcset="/pydd/assets/images/responsive/pydd-dd-web-result-480.webp 480w, /pydd/assets/images/responsive/pydd-dd-web-result-768.webp 768w, /pydd/assets/images/responsive/pydd-dd-web-result-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 700px" }
 <figcaption>دامپ تعاملی HTML — FastAPI / Flask / Django</figcaption>
 </figure>
 
@@ -25,19 +25,19 @@ python -m pip install pydd-web
 
 <div class="grid cards fw-cards" markdown>
 
--   [![FastAPI](../assets/logos/fastapi.svg){ .fw-logo }](frameworks/fastapi.md)
+-   [![FastAPI](../assets/logos/fastapi.svg){ .fw-logo loading="lazy" decoding="async" }](frameworks/fastapi.md)
 
     **[FastAPI](frameworks/fastapi.md)**
 
     خودکار با `import pydd`
 
--   [![Flask](../assets/logos/flask.svg){ .fw-logo }](frameworks/flask.md)
+-   [![Flask](../assets/logos/flask.svg){ .fw-logo loading="lazy" decoding="async" }](frameworks/flask.md)
 
     **[Flask](frameworks/flask.md)**
 
     `install_flask(app)`
 
--   [![Django](../assets/logos/django.svg){ .fw-logo }](frameworks/django.md)
+-   [![Django](../assets/logos/django.svg){ .fw-logo loading="lazy" decoding="async" }](frameworks/django.md)
 
     **[Django](frameworks/django.md)**
 
@@ -97,17 +97,17 @@ Import صریح هم ممکن است: `from pydd import dd, dump, render_html, r
 ## پیش‌نمایش زنده
 
 <figure class="shot" markdown>
-![دامپ چندمتغیره HTML](../assets/images/pydd-dd-web-result.jpg)
+![دامپ چندمتغیره HTML](../assets/images/pydd-dd-web-result.jpg){ .doc-preview loading="lazy" decoding="async" width="1400" height="933" srcset="/pydd/assets/images/responsive/pydd-dd-web-result-480.webp 480w, /pydd/assets/images/responsive/pydd-dd-web-result-768.webp 768w, /pydd/assets/images/responsive/pydd-dd-web-result-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 700px" }
 <figcaption>چند متغیر — پنل‌های برچسب‌دار در مرورگر</figcaption>
 </figure>
 
 <figure class="shot" markdown>
-![پنل دامپ dict](../assets/images/pydd-dd-dict-panel.jpg)
+![پنل دامپ dict](../assets/images/pydd-dd-dict-panel.jpg){ .doc-preview loading="lazy" decoding="async" width="1400" height="933" srcset="/pydd/assets/images/responsive/pydd-dd-dict-panel-480.webp 480w, /pydd/assets/images/responsive/pydd-dd-dict-panel-768.webp 768w, /pydd/assets/images/responsive/pydd-dd-dict-panel-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 700px" }
 <figcaption>هدر تایپ‌شده، درخت قابل باز شدن، محل فراخوانی</figcaption>
 </figure>
 
 <figure class="shot" markdown>
-![خروجی ترمینال با pydump](../assets/images/pydump-dd-terminal-result.jpg)
+![خروجی ترمینال با pydump](../assets/images/pydump-dd-terminal-result.jpg){ .doc-preview loading="lazy" decoding="async" width="1400" height="933" srcset="/pydd/assets/images/responsive/pydump-dd-terminal-result-480.webp 480w, /pydd/assets/images/responsive/pydump-dd-terminal-result-768.webp 768w, /pydd/assets/images/responsive/pydump-dd-terminal-result-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 700px" }
 <figcaption>خارج از HTTP — همان داده با pydump در ترمینال</figcaption>
 </figure>
 
