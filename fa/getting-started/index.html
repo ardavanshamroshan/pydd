@@ -90,6 +90,12 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="../../library/marks/pydd.svg">
   <link rel="apple-touch-icon" href="../../library/marks/pydd-180.png">
 
+    <script type="module">
+      import { syncHeading } from './../../library/controls.js?v=paths'
+      syncHeading()
+      window.addEventListener('hashchange', syncHeading)
+    </script>
+
 
   </head>
   
@@ -1005,7 +1011,10 @@
               <article class="md-content__inner md-typeset">
                 
 
-    <nav class="package-crumb"><a href="/">کتابخانهٔ توسعه‌دهنده</a><span>›</span><a href="/pydd/fa/">pydd</a><span>›</span><strong>شروع کار</strong></nav>
+
+
+<nav class="path-trail" dir="rtl" aria-label="مسیر راهنما"><ol><li><a href="/" target="_self"><bdi>کتابخانهٔ توسعه‌دهنده</bdi></a></li><li><a href="/#packages" target="_self"><bdi>بسته‌ها</bdi></a></li><li><a href="/pydd/fa/" target="_self"><bdi>pydd</bdi></a></li><li><a href="/pydd/fa/#start" target="_self"><bdi>راه‌اندازی</bdi></a></li><li aria-current="page"><bdi>شروع کار</bdi></li></ol></nav>
+
 
                   
 

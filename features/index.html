@@ -90,6 +90,12 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="../library/marks/pydd.svg">
   <link rel="apple-touch-icon" href="../library/marks/pydd-180.png">
 
+    <script type="module">
+      import { syncHeading } from './../library/controls.js?v=paths'
+      syncHeading()
+      window.addEventListener('hashchange', syncHeading)
+    </script>
+
 
   </head>
   
@@ -1083,7 +1089,10 @@
               <article class="md-content__inner md-typeset">
                 
 
-    <nav class="package-crumb"><a href="/">Developer library</a><span>›</span><a href="/pydd/">pydd</a><span>›</span><strong>Features</strong></nav>
+
+
+<nav class="path-trail" dir="ltr" aria-label="Breadcrumb"><ol><li><a href="/" target="_self"><bdi>Developer library</bdi></a></li><li><a href="/#packages" target="_self"><bdi>Packages</bdi></a></li><li><a href="/pydd/" target="_self"><bdi>pydd</bdi></a></li><li><a href="/pydd/#examples" target="_self"><bdi>Examples</bdi></a></li><li aria-current="page"><bdi>Features</bdi></li></ol></nav>
+
 
                   
 
