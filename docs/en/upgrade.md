@@ -123,4 +123,4 @@ Or allow patch updates:
 - [Changelog](changelog.md)
 - [PyPI — pydd-web](https://pypi.org/project/pydd-web/)
 - [GitHub releases](https://github.com/ardavanshamroshan/pydd/releases)
-- [pydump upgrade guide](https://ardavanshamroshan.github.io/pydump/en/upgrade/)
+- [pydump upgrade guide](https://ardavanshamroshan.github.io/pydump/upgrade/)

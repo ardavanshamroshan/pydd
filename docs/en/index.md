@@ -4,6 +4,12 @@
 
 Built on **[pydump](https://pypi.org/project/pydump-dd/)** — the terminal dump-and-die core.
 
+<nav class="library-path" aria-label="Quick start">
+  <a href="installation/"><small>01</small>Installation</a>
+  <a href="getting-started/"><small>02</small>First example</a>
+  <a href="api/"><small>03</small>API reference</a>
+</nav>
+
 <figure class="shot" markdown>
 ![pydd HTML dump in the browser](../assets/images/pydd-dd-web-result.jpg)
 <figcaption>Interactive HTML dump — FastAPI / Flask / Django</figcaption>

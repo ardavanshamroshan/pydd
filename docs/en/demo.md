@@ -139,7 +139,7 @@ data = {"framework": None, "mode": "terminal"}
 dd(data)  # prints to stderr, exits 1
 ```
 
-Or use pydump directly: [pydump demo](https://ardavanshamroshan.github.io/pydump/en/demo/).
+Or use pydump directly: [pydump demo](https://ardavanshamroshan.github.io/pydump/demo/).
 
 ---
 
@@ -167,4 +167,4 @@ Console:
 |----------|-----|
 | PyPI | [pypi.org/project/pydd-web](https://pypi.org/project/pydd-web/) |
 | GitHub | [github.com/ardavanshamroshan/pydd](https://github.com/ardavanshamroshan/pydd) |
-| pydump demo | [ardavanshamroshan.github.io/pydump/en/demo/](https://ardavanshamroshan.github.io/pydump/en/demo/) |
+| pydump demo | [ardavanshamroshan.github.io/pydump/demo/](https://ardavanshamroshan.github.io/pydump/demo/) |

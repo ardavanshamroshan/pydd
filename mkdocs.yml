@@ -83,6 +83,7 @@ plugins:
 
 extra_css:
   - stylesheets/nova.css
+  - stylesheets/library.css
 
 markdown_extensions:
   - admonition
@@ -111,10 +112,10 @@ extra:
       link: https://pypi.org/project/pydd-web/
   alternate:
     - name: English
-      link: /
+      link: /pydd/
       lang: en
     - name: فارسی
-      link: /fa/
+      link: /pydd/fa/
       lang: fa
 
 nav:

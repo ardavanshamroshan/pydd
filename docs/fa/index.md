@@ -4,6 +4,12 @@
 
 بر پایه **[pydump](https://pypi.org/project/pydump-dd/)** — هستهٔ دامپ ترمینال.
 
+<nav class="library-path" aria-label="شروع سریع">
+  <a href="installation/"><small>01</small>نصب</a>
+  <a href="getting-started/"><small>02</small>اولین مثال</a>
+  <a href="api/"><small>03</small>مرجع API</a>
+</nav>
+
 <figure class="shot" markdown>
 ![دامپ HTML در مرورگر](../assets/images/pydd-dd-web-result.jpg)
 <figcaption>دامپ تعاملی HTML — FastAPI / Flask / Django</figcaption>

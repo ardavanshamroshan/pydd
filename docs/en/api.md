@@ -121,4 +121,4 @@ print(pydd.__version__)  # e.g. 0.2.4
 
 - [PyPI — pydd-web](https://pypi.org/project/pydd-web/)
 - [GitHub — pydd](https://github.com/ardavanshamroshan/pydd)
-- [pydump API](https://ardavanshamroshan.github.io/pydump/en/api/)
+- [pydump API](https://ardavanshamroshan.github.io/pydump/api/)

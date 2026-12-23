@@ -4,7 +4,7 @@
     {% for alt in config.extra.alternate %}
       <a
         href="{{ alt.link | url }}"
-        hreflang="{{ alt.lang }}"
+        rel="alternate" hreflang="{{ alt.lang }}"
         class="mint-lang__btn{% if alt.lang == config.theme.language %} mint-lang__btn--active{% endif %}"
         title="{{ alt.name }}"
       >{{ alt.lang | upper }}</a>
