@@ -1,21 +1,12 @@
-# Package documentation
+# Documentation
 
-Use Node 22 and Python 3. Run these commands from the repository root
-with a Python virtual environment active.
+Edit articles under `docs/en` and `docs/fa`. Activate a Python environment with `requirements-docs.txt` installed.
+
+The [Developer Library](https://github.com/ardavanshamroshan/ardavanshamroshan.github.io/tree/main/template) owns the template, controls, typography and color palettes. Place both repositories side by side. From the library checkout, use Node 22 and Python 3 to build the current documentation.
 
 ```sh
-python3 -m pip install -r requirements-docs.txt
-npm ci --prefix reader
-npm run build --prefix reader
+npm ci
+npm run build -- pydd
 ```
 
-Edit articles under `docs/en` and `docs/fa`. Add new pages to the sidebar in
-`reader/book.mjs` as well as the MkDocs navigation. MkDocs builds the package
-index and supplies the existing heading IDs. VitePress renders the articles
-at their original URLs. Publish the completed `site/` to `gh-pages` with
-`.nojekyll`. Running MkDocs alone will omit the shared reader.
-
-The reader imports the navigation, controls, typography, direction handling
-and styles from the AI Skills revision pinned in `package.json`. Update
-that revision and the lockfile together across the three package readers.
-The package tabs and article slots live in `.vitepress/theme/Layout.vue`.
+Review `dist/pydd/` before updating the static site on the existing `gh-pages` branch. The build does not publish.
