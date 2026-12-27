@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.6] - 2026-12-27
+
+- Require `pydump-dd>=0.2.6` for compact inspection of nested driver modules.
+- Keep Flask request state separate when requests overlap.
+- Preserve application exceptions in FastAPI by running HTTP middleware in the same ASGI task.
+- Test sync and async views in Django, Flask and FastAPI, including normal responses after a dump.
+
 ## [0.2.5] - 2026-12-27
 
 ### Added

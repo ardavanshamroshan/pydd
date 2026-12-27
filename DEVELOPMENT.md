@@ -92,14 +92,14 @@ Terminal output intentionally differs: **pydump expands everything**; **pydd HTM
 **Middleware order matters:**
 
 1. If `app._pydd_boot_html` → return `HTMLResponse(500)` immediately
-2. Else set `in_request`, call `call_next`, reset context
+2. For HTTP requests set `in_request`, await the ASGI app in the same task and reset the context. Pass WebSocket and lifespan events through unchanged.
 
 **Exception handler** — `DdException` → `HTMLResponse(exc.html, 500)`
 
 ### Flask (`integrations/flask.py`)
 
 - `before_request` → `set_in_request(True)`
-- `teardown_request` → reset token
+- `teardown_request` → remove the token from the request environment and reset the context
 - `@app.errorhandler(DdException)` → `(html, 500)`
 
 No boot-mode support for Flask yet (only FastAPI `arm()`).
@@ -119,7 +119,7 @@ def __call__(self, request):
         reset_in_request(token)
 ```
 
-`process_exception` kept for compatibility but **`__call__` catch is required** for modern Django middleware.
+Django calls `process_exception` for exceptions raised by the view. The outer `finally` restores the previous context.
 
 ## Public exports (`__init__.py`)
 
@@ -132,24 +132,15 @@ Installing `pydd` alone is enough for terminal + web APIs.
 
 ## Testing
 
-### Unit tests
+With both repositories checked out side by side, run the following from the `pydd` checkout.
 
 ```bash
-cd pydd
-uv sync --extra dev
-uv run pytest -q
+uv venv
+uv pip install -e ../pydump -e ".[dev]"
+.venv/bin/python -m pytest -q
 ```
 
-Covers HTML render, terminal fallback, `DdException`, boot mode with `TestClient`.
-
-### Integration projects
-
-| Directory | Command | What it proves |
-|-----------|---------|----------------|
-| `../blog` | `uvicorn main:app` | FastAPI route + boot `dd(app)` |
-| `../testDDInFlask` | `python app.py` | Flask `/dd` HTML |
-| `../testDDInDjango` | `manage.py runserver` | Django `/dd/` HTML |
-| `../testdump` | `python test_dd.py` | pydump only (not pydd) |
+The test clients exercise sync and async views in all three frameworks, overlapping Flask requests, FastAPI boot dumps and WebSocket traffic. No server is required.
 
 ### FastAPI smoke (in-repo)
 

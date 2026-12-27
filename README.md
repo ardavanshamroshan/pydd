@@ -8,6 +8,12 @@ Inspect Python objects in the browser while developing FastAPI, Flask or Django 
 
 [English documentation](https://ardavanshamroshan.github.io/pydd/) · [فارسی](https://ardavanshamroshan.github.io/pydd/fa/) · [PyPI](https://pypi.org/project/pydd-web/) · [GitHub releases](https://github.com/ardavanshamroshan/pydd/releases)
 
+## Install 0.2.6 from GitHub Releases
+
+```bash
+python -m pip install https://github.com/ardavanshamroshan/pydump/releases/download/v0.2.6/pydump_dd-0.2.6-py3-none-any.whl https://github.com/ardavanshamroshan/pydd/releases/download/v0.2.6/pydd_web-0.2.6-py3-none-any.whl
+```
+
 ## Try it in a local FastAPI app
 
 In a Python 3.10+ virtual environment, install the web package and server.
@@ -78,11 +84,11 @@ dd(app)  # every request serves dump HTML until restart
 
 | Framework | Setup |
 |-----------|--------|
-| **FastAPI** | Auto-wired on `import pydd` |
+| **FastAPI** | Import `pydd` before creating the app, or call `install_fastapi(app)` before serving requests |
 | **Flask** | `install_flask(app)` |
 | **Django** | `PyddMiddleware` in `MIDDLEWARE` |
 
-Inside an HTTP request, `dd()` raises `DdException` with HTML; the framework returns it as a 500 page. Outside a request, behavior matches `pydump`.
+In a wired view, use `from pydd import dd`. The terminal helper `pydump.dd()` can stop the process. Inside an HTTP request, `pydd.dd()` raises `DdException` with HTML; the framework returns it as a 500 page. Outside a request, behavior matches `pydump`.
 
 ## Installation
 
@@ -161,14 +167,12 @@ uv run uvicorn main:app --reload
 
 ### Install into the pydd repo itself (development)
 
-Check [pyproject.toml](https://github.com/ardavanshamroshan/pydd/blob/main/pyproject.toml) for the required `pydump-dd` version. For a source checkout requiring 0.2.5, you can install the [matching terminal package](https://github.com/ardavanshamroshan/pydump) from a sibling checkout with `python -m pip install -e ../pydump` before installing pydd in the same virtual environment.
+With the [pydump repository](https://github.com/ardavanshamroshan/pydump) checked out beside `pydd`, run these commands from the `pydd` directory.
 
 ```bash
-cd /path/to/pydd
-pip install -e ".[dev]"
-# or
-uv sync --extra dev
-uv run pytest -q
+uv venv
+uv pip install -e ../pydump -e ".[dev]"
+.venv/bin/python -m pytest -q
 ```
 
 ## FastAPI
@@ -273,6 +277,8 @@ def debug_dump():
     })
 ```
 
+For async Flask views, install `flask[async]` as well.
+
 `install_flask` registers `before_request` / `teardown_request` for the request flag and an error handler for `DdException`.
 
 ---
@@ -331,7 +337,7 @@ def debug_dump(request):
     })
 ```
 
-`PyddMiddleware` sets the request context and catches `DdException` in `__call__`, returning `HttpResponse(status=500)`.
+`PyddMiddleware` sets the request context and handles `DdException` from views in `process_exception`, returning an HTML response with status 500.
 
 ---
 
@@ -433,7 +439,7 @@ configure(project_root=Path(__file__).resolve().parent)
 - **Boot mode hijacks all routes** — while armed, every URL serves the dump
 - **HTML collapse does not exist in terminal** — use `render_text` / `pydump` for full CLI trees
 - **Dynamic builtins vs checkers** — Ruff needs `builtins = ["dd", "dump"]`; Pyright/Pylance need an explicit or `TYPE_CHECKING` import (see Editor / linter)
-- **FastAPI monkey-patch** — patches `FastAPI.__init__`; avoid if you need strict import side-effect control (call `install_fastapi` manually instead and skip auto-patch — advanced)
+- Importing `pydd`, including `pydd.integrations`, patches `FastAPI.__init__` when FastAPI is installed. Use `pydump` alone for terminal output without this patch.
 - **Limited object dumping** — same introspection limits as `pydump`
 - **Django** — requires middleware entry in `settings.py` (not automatic)
 

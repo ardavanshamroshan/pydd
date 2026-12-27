@@ -1,20 +1,20 @@
 # FastAPI
 
-با `import pydd`، FastAPI **خودکار** وصل می‌شود. نیازی به `install()` دستی نیست.
+برای راه‌اندازی خودکار، پیش از ساخت برنامهٔ FastAPI، ماژول `pydd` را وارد کنید.
 
 ## نصب و اجرا
 
 === "pip"
 
     ```bash
-    pip install "pydd-web[fastapi]"
+    pip install "pydd-web[fastapi]" uvicorn
     uvicorn main:app --reload
     ```
 
 === "uv"
 
     ```bash
-    uv add "pydd-web[fastapi]"
+    uv add "pydd-web[fastapi]" uvicorn
     uv run uvicorn main:app --reload
     ```
 
@@ -31,7 +31,7 @@ app = FastAPI()
 
 @app.get("/posts/{post_id}")
 def show_post(post_id: int):
-    post = load_post(post_id)
+    post = {"id": post_id, "title": "Sample post"}
     dd(post)   # HTML 500 در مرورگر
 ```
 
@@ -77,23 +77,20 @@ import pydd
 from main import app
 
 client = TestClient(app)
-response = client.get("/debug")
+response = client.get("/posts/1")
 assert response.status_code == 500
 assert "sf-dump" in response.text
 ```
 
-## بدون auto-patch (پیشرفته)
+## برنامهٔ موجود FastAPI
 
-اگر side effect import نمی‌خواهید:
+اگر برنامه را قبلاً ساخته‌اید، پیش از اولین درخواست `install_fastapi(app)` را فراخوانی کنید. وارد کردن `pydd.integrations` راه‌اندازی خودکار را برای برنامه‌های بعدی هم فعال می‌کند.
 
 ```python
 from pydd.integrations import install_fastapi
 
-app = FastAPI()
 install_fastapi(app)
 ```
-
-patch خودکار برای instanceهای دیگر `FastAPI()` در همان process از بین می‌رود.
 
 ## لینک‌ها
 

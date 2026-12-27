@@ -1,20 +1,20 @@
 # FastAPI
 
-FastAPI is **auto-wired** when you `import pydd`. No manual `install()` call needed.
+Import `pydd` before creating the FastAPI application for automatic setup.
 
 ## Install and run
 
 === "pip"
 
     ```bash
-    pip install "pydd-web[fastapi]"
+    pip install "pydd-web[fastapi]" uvicorn
     uvicorn main:app --reload
     ```
 
 === "uv"
 
     ```bash
-    uv add "pydd-web[fastapi]"
+    uv add "pydd-web[fastapi]" uvicorn
     uv run uvicorn main:app --reload
     ```
 
@@ -31,7 +31,7 @@ app = FastAPI()
 
 @app.get("/posts/{post_id}")
 def show_post(post_id: int):
-    post = load_post(post_id)
+    post = {"id": post_id, "title": "Sample post"}
     dd(post)   # HTML 500 in browser
 ```
 
@@ -77,24 +77,20 @@ import pydd
 from main import app
 
 client = TestClient(app)
-response = client.get("/debug")
+response = client.get("/posts/1")
 assert response.status_code == 500
 assert "sf-dump" in response.text
 ```
 
-## Avoid auto-patch (advanced)
+## Existing FastAPI app
 
-If you need zero import side effects:
+If the app already exists, call `install_fastapi(app)` before the first request. Importing `pydd.integrations` also enables automatic setup for future apps.
 
 ```python
-# Do NOT import pydd at module level
 from pydd.integrations import install_fastapi
 
-app = FastAPI()
 install_fastapi(app)
 ```
-
-You lose automatic patching for other `FastAPI()` instances in the same process.
 
 ## Links
 

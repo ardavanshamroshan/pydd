@@ -30,7 +30,7 @@ pip install "pydd-web[all]"
 | `flask` | Flask >= 2.3 |
 | `django` | Django >= 4.2 |
 | `all` | All three frameworks |
-| `dev` | pytest, httpx, fastapi[standard] (development only) |
+| `dev` | pytest, httpx, fastapi[standard], flask[async], django (development only) |
 
 ## pip + virtual environment
 
@@ -56,7 +56,7 @@ uv add "pydd-web[fastapi]"
 [project]
 dependencies = [
     "fastapi[standard]",
-    "pydd-web>=0.2.4",
+    "pydd-web>=0.2.6",
 ]
 ```
 
@@ -81,18 +81,18 @@ See [pydump documentation](https://ardavanshamroshan.github.io/pydump/).
 Clone and install in editable mode:
 
 ```bash
+git clone https://github.com/ardavanshamroshan/pydump.git
 git clone https://github.com/ardavanshamroshan/pydd.git
 cd pydd
-pip install -e ".[dev]"
-# or
-uv sync --extra dev
-uv run pytest -q
+uv venv
+uv pip install -e ../pydump -e ".[dev]"
+.venv/bin/python -m pytest -q
 ```
 
 ## Requirements
 
 - **Python** >= 3.10
-- **Runtime dependency:** `pydump-dd>=0.2.4`
+- **Runtime dependency:** `pydump-dd>=0.2.6`
 - Framework packages are optional unless you use that integration
 
 ## Verify installation
@@ -101,7 +101,7 @@ uv run pytest -q
 python -c "import pydd; print(pydd.__version__)"
 ```
 
-Expected output: `0.2.4` (or your installed version).
+Expected output: `0.2.6` (or your installed version).
 
 ## Links
 

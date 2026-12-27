@@ -43,7 +43,6 @@ def debug_dump(request):
     dd({
         "title": "Django dd test",
         "query": dict(request.GET),
-        "user": str(request.user),
     })
 ```
 
@@ -64,14 +63,7 @@ Visit `/dd/` to trigger the HTML dump.
 
 ## What the middleware does
 
-`PyddMiddleware.__call__`:
-
-1. Sets the in-request flag
-2. Calls `get_response(request)`
-3. Catches `DdException` → `HttpResponse(html, status=500)`
-4. Resets the flag in `finally`
-
-`process_exception` is kept for compatibility with older Django patterns.
+The middleware sets the request flag and resets it in `finally`. Django calls `process_exception` when a view raises `DdException`. The hook returns an HTML response with status 500 and leaves unrelated exceptions to Django.
 
 ## Laravel-style globals
 
@@ -80,7 +72,7 @@ Visit `/dd/` to trigger the HTML dump.
 import pydd
 
 # in any view
-dd(request.session)
+dd(request.GET)
 ```
 
 ## Links

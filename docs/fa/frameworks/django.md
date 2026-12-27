@@ -43,7 +43,6 @@ def debug_dump(request):
     dd({
         "title": "Django dd test",
         "query": dict(request.GET),
-        "user": str(request.user),
     })
 ```
 
@@ -64,14 +63,7 @@ urlpatterns = [
 
 ## middleware چه می‌کند
 
-`PyddMiddleware.__call__`:
-
-1. پرچم in-request
-2. `get_response(request)`
-3. `DdException` → `HttpResponse(html, status=500)`
-4. reset در `finally`
-
-`process_exception` برای سازگاری با الگوهای قدیمی Django مانده.
+میان‌افزار وضعیت درخواست را تنظیم می‌کند و در `finally` به حالت قبل برمی‌گرداند. وقتی view خطای `DdException` می‌دهد، جنگو `process_exception` را فراخوانی می‌کند. این تابع پاسخ HTML با کد ۵۰۰ برمی‌گرداند و پردازش بقیهٔ خطاها را به جنگو می‌سپارد.
 
 ## globals شبیه Laravel
 
@@ -80,7 +72,7 @@ urlpatterns = [
 import pydd
 
 # در هر view
-dd(request.session)
+dd(request.GET)
 ```
 
 ## لینک‌ها

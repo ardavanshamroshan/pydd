@@ -11,16 +11,18 @@ def install_flask(app: Any) -> None:
     if getattr(app, '_pydd_installed', False):
         return
 
+    from flask import request
+
     @app.before_request
     def _pydd_enter() -> None:
-        app._pydd_token = set_in_request(True)
+        # The app is shared by overlapping requests. Keep each token on its request.
+        request.environ['pydd.request_token'] = set_in_request(True)
 
     @app.teardown_request
     def _pydd_leave(exc: BaseException | None = None) -> None:
-        token = getattr(app, '_pydd_token', None)
+        token = request.environ.pop('pydd.request_token', None)
         if token is not None:
             reset_in_request(token)
-            app._pydd_token = None
 
     @app.errorhandler(DdException)
     def _on_dd(exc: DdException) -> tuple[str, int]:

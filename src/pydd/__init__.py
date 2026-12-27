@@ -18,7 +18,7 @@ __all__ = [
     'inspect_value',
     'pydump',
 ]
-__version__ = '0.2.5'
+__version__ = '0.2.6'
 
 # Installing pydd also installs pydump — expose for ``import pydump`` / ``from pydd import pydump``.
 import pydump  # noqa: E402

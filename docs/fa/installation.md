@@ -30,7 +30,7 @@ pip install "pydd-web[all]"
 | `flask` | Flask >= 2.3 |
 | `django` | Django >= 4.2 |
 | `all` | هر سه فریم‌ورک |
-| `dev` | pytest، httpx، fastapi[standard] (فقط توسعه) |
+| `dev` | pytest، httpx، fastapi[standard], flask[async], django (فقط توسعه) |
 
 ## pip + محیط مجازی
 
@@ -56,7 +56,7 @@ uv add "pydd-web[fastapi]"
 [project]
 dependencies = [
     "fastapi[standard]",
-    "pydd-web>=0.2.4",
+    "pydd-web>=0.2.6",
 ]
 ```
 
@@ -79,18 +79,18 @@ pip install pydump-dd
 ## نصب برای توسعه
 
 ```bash
+git clone https://github.com/ardavanshamroshan/pydump.git
 git clone https://github.com/ardavanshamroshan/pydd.git
 cd pydd
-pip install -e ".[dev]"
-# یا
-uv sync --extra dev
-uv run pytest -q
+uv venv
+uv pip install -e ../pydump -e ".[dev]"
+.venv/bin/python -m pytest -q
 ```
 
 ## نیازمندی‌ها
 
 - **پایتون** >= 3.10
-- **وابستگی runtime:** `pydump-dd>=0.2.4`
+- **وابستگی runtime:** `pydump-dd>=0.2.6`
 - بسته‌های فریم‌ورک اختیاری‌اند مگر آن integration را استفاده کنید
 
 ## تأیید نصب
@@ -99,7 +99,7 @@ uv run pytest -q
 python -c "import pydd; print(pydd.__version__)"
 ```
 
-خروجی مورد انتظار: `0.2.4` (یا نسخهٔ نصب‌شده).
+خروجی مورد انتظار: `0.2.6` (یا نسخهٔ نصب‌شده).
 
 ## لینک‌ها
 
