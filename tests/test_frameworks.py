@@ -38,7 +38,8 @@ def _check_routes(get, capsys):
                 assert media.startswith('text/html')
                 assert 'sf-dump-toggle' in body
                 assert 'نیما &amp; Ada' in body and 'editor' in body
-                assert '$payload' in body and '$count' in body
+                assert '· payload · dict' in body and '· count · scalar' in body
+                assert '$payload' not in body and '$count' not in body
                 assert 'test_frameworks.py:' in body
             else:
                 assert status == 200 and body == 'normal response'
@@ -192,3 +193,37 @@ def test_django_sync_and_async(capsys):
 
         _check_routes(get, capsys)
         _check_routes(lambda path: asyncio.run(async_get(path)), capsys)
+
+
+def test_detached_fastapi_task_cannot_reuse_completed_request():
+    import httpx
+    from fastapi import FastAPI
+
+    async def exercise():
+        app = FastAPI()
+        finished = asyncio.Event()
+        tasks = []
+
+        async def detached():
+            await finished.wait()
+            assert not in_request()
+            # Catch even SystemExit here so a regression cannot exit the runner.
+            with pytest.raises(BaseException) as raised:
+                dd('late dump')
+            assert isinstance(raised.value, RuntimeError)
+            assert 'request ended' in str(raised.value)
+
+        @app.get('/')
+        async def view():
+            tasks.append(asyncio.create_task(detached()))
+            return {'active': in_request()}
+
+        transport = httpx.ASGITransport(app=app)
+        async with httpx.AsyncClient(transport=transport, base_url='http://test') as client:
+            response = await client.get('/')
+            assert response.json() == {'active': True}
+        finished.set()
+        await tasks[0]
+        assert not in_request()
+
+    asyncio.run(exercise())

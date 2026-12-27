@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.7] - 2026-12-27
+
+- Require `pydump-dd>=0.2.7` for pytest formatting and mock inspection.
+- Show Python variable names without adding a dollar sign to dump labels.
+- Expire HTTP context in detached tasks when a request finishes. A later `dd()` raises `RuntimeError` in that task. Use `dump()` for background work.
+- Display pytest dumps once with a single source location and terminal colors using the pydump pytest plugin.
+
 ## [0.2.6] - 2026-12-27
 
 - Require `pydump-dd>=0.2.6` for compact inspection of nested driver modules.

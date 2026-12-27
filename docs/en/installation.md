@@ -56,7 +56,7 @@ uv add "pydd-web[fastapi]"
 [project]
 dependencies = [
     "fastapi[standard]",
-    "pydd-web>=0.2.6",
+    "pydd-web>=0.2.7",
 ]
 ```
 
@@ -92,7 +92,7 @@ uv pip install -e ../pydump -e ".[dev]"
 ## Requirements
 
 - **Python** >= 3.10
-- **Runtime dependency:** `pydump-dd>=0.2.6`
+- **Runtime dependency:** `pydump-dd>=0.2.7`
 - Framework packages are optional unless you use that integration
 
 ## Verify installation
@@ -101,7 +101,7 @@ uv pip install -e ../pydump -e ".[dev]"
 python -c "import pydd; print(pydd.__version__)"
 ```
 
-Expected output: `0.2.6` (or your installed version).
+Expected output: `0.2.7` (or your installed version).
 
 ## Links
 

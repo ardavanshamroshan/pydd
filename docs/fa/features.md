@@ -6,7 +6,7 @@
 - **helperهای شبیه Laravel** — یک‌بار `import pydd`، بعد `dd` / `dump` به‌صورت builtin در کل پروژه
 - **HTML تعاملی** — تم تیره شبیه Symfony با باز/بسته کردن ساختارهای تو در تو
 - **هسته inspection مشترک** — همان درخت `DumpNode` مثل [pydump](https://pypi.org/project/pydump-dd/)
-- **tip محل فراخوانی** — `$variable · kind · type` و `// file:line` در HTML و ترمینال
+- **tip محل فراخوانی** — `variable · kind · type` و `// file:line` در HTML و ترمینال
 - **چند مقدار** — آرگومان positional و keyword؛ هر کدام بلوک دامپ جدا
 - **FastAPI بدون تنظیم** — middleware و handler با `import pydd`
 - **Flask / Django صریح** — `install_flask(app)` و `PyddMiddleware`

@@ -8,10 +8,10 @@ Inspect Python objects in the browser while developing FastAPI, Flask or Django 
 
 [English documentation](https://ardavanshamroshan.github.io/pydd/) · [فارسی](https://ardavanshamroshan.github.io/pydd/fa/) · [PyPI](https://pypi.org/project/pydd-web/) · [GitHub releases](https://github.com/ardavanshamroshan/pydd/releases)
 
-## Install 0.2.6 from GitHub Releases
+## Install 0.2.7 from GitHub Releases
 
 ```bash
-python -m pip install https://github.com/ardavanshamroshan/pydump/releases/download/v0.2.6/pydump_dd-0.2.6-py3-none-any.whl https://github.com/ardavanshamroshan/pydd/releases/download/v0.2.6/pydd_web-0.2.6-py3-none-any.whl
+python -m pip install https://github.com/ardavanshamroshan/pydump/releases/download/v0.2.7/pydump_dd-0.2.7-py3-none-any.whl https://github.com/ardavanshamroshan/pydd/releases/download/v0.2.7/pydd_web-0.2.7-py3-none-any.whl
 ```
 
 ## Try it in a local FastAPI app
@@ -345,7 +345,10 @@ def debug_dump(request):
 
 Call `dd()` in a test or fixture and run `python -m pytest` as usual.
 Pytest shows the values and source location, then stops the session with exit code 1.
-No capture flags or plugin configuration are needed.
+`pydump-dd` 0.2.7 includes a pytest plugin that
+prints each value once after the summary. Named values retain their labels
+and the first value shows the call site. With plugin autoload disabled, pytest
+shows the dump in its ordinary exit message instead.
 
 ```python
 from pydd import dd

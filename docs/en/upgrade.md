@@ -116,7 +116,7 @@ Or allow patch updates:
 | `ModuleNotFoundError: pydd` | Install **`pydd-web`**, not `pydd` on PyPI |
 | Terminal tips show `pydd/api.py` | Upgrade to >= 0.2.1 |
 | HTML dumps merged together | Upgrade to >= 0.2.1 |
-| Missing `$variable` in tips | Upgrade pydump to >= 0.2.2 (via pydd upgrade) |
+| Missing the variable name in tips | Upgrade pydump to >= 0.2.2 (via pydd upgrade) |
 
 ## Links
 

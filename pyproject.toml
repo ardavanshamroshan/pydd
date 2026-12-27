@@ -1,6 +1,6 @@
 [project]
 name = "pydd-web"
-version = "0.2.6"
+version = "0.2.7"
 description = "Dump-and-die for web frameworks (FastAPI, Flask, Django) — HTML dumps on top of pydump-dd"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -18,7 +18,7 @@ classifiers = [
     "Topic :: Software Development :: Debuggers",
 ]
 dependencies = [
-    "pydump-dd>=0.2.6",
+    "pydump-dd>=0.2.7",
 ]
 
 [project.optional-dependencies]

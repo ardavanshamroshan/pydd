@@ -4,6 +4,7 @@ import subprocess
 import sys
 
 import pytest
+
 from pydd import DdException, configure, dd, dump, render_html, render_text
 
 
@@ -128,10 +129,32 @@ def test_second(service):
 ''')
     result = subprocess.run(
         [sys.executable, '-m', 'pytest', test.name], cwd=tmp_path,
-        capture_output=True, text=True, timeout=30,
+        capture_output=True, text=True, check=False, timeout=30,
     )
     output = result.stdout + result.stderr
     assert result.returncode == 1, output
     assert output.count('Alice') == 1, output
-    assert 'test_profile.py:7' in output and '$profile' in output
+    assert output.count('test_profile.py:7') == 1
+    assert output.count('profile = dict:') == 1
+    assert '$profile' not in output
+    assert '1 dump' in output
+    assert '_pytest.outcomes.Exit' not in output
     assert 'SystemExit' not in output and 'AssertionError' not in output
+
+
+def test_html_preserves_dollars_in_values_only():
+    price = '$10'
+    html = render_html(price)
+    assert 'price · scalar · str' in html
+    assert '$10' in html and '$price' not in html
+
+
+def test_html_dump_of_mock_is_read_only():
+    from unittest.mock import AsyncMock, MagicMock
+
+    users = AsyncMock()
+    users.add = AsyncMock()
+    mapping = MagicMock(spec=dict)
+    html = render_html(users, mapping)
+    assert 'add' in html and 'awaits=0' in html
+    assert users.mock_calls == [] and mapping.mock_calls == []

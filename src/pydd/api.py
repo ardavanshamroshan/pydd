@@ -12,7 +12,7 @@ from pydump import render_text as pydump_render_text
 from pydump.helpers import install_helpers as _install_helpers
 
 from pydd.boot import arm, find_app
-from pydd.context import DdException, in_request
+from pydd.context import DdException, in_request, request_finished
 from pydd.html import build_html
 
 __all__ = [
@@ -50,11 +50,15 @@ def dd(*args: Any, **kwargs: Any) -> None:
     """Dump and die.
 
     - Inside wired HTTP request → raise DdException(HTML)
+    - After a detached task outlives the request → raise RuntimeError
     - With FastAPI app arg → arm dump (server stays up; refresh tab)
     - Else → pydump stops the pytest session or CLI process
     """
     if in_request():
         raise DdException(build_html(*args, **kwargs))
+    if request_finished():
+        # A detached task cannot send HTML or safely exit the server process.
+        raise RuntimeError('dd() called after the request ended. Use dump() in background tasks.')
     app = find_app(*args, **kwargs)
     if app is not None:
         arm(app, build_html(*args, **kwargs))

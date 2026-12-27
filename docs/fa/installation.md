@@ -56,7 +56,7 @@ uv add "pydd-web[fastapi]"
 [project]
 dependencies = [
     "fastapi[standard]",
-    "pydd-web>=0.2.6",
+    "pydd-web>=0.2.7",
 ]
 ```
 
@@ -90,7 +90,7 @@ uv pip install -e ../pydump -e ".[dev]"
 ## نیازمندی‌ها
 
 - **پایتون** >= 3.10
-- **وابستگی runtime:** `pydump-dd>=0.2.6`
+- **وابستگی runtime:** `pydump-dd>=0.2.7`
 - بسته‌های فریم‌ورک اختیاری‌اند مگر آن integration را استفاده کنید
 
 ## تأیید نصب
@@ -99,7 +99,7 @@ uv pip install -e ../pydump -e ".[dev]"
 python -c "import pydd; print(pydd.__version__)"
 ```
 
-خروجی مورد انتظار: `0.2.6` (یا نسخهٔ نصب‌شده).
+خروجی مورد انتظار: `0.2.7` (یا نسخهٔ نصب‌شده).
 
 ## لینک‌ها
 

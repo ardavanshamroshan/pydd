@@ -99,7 +99,7 @@ pip uninstall pydd pydd-web 2>/dev/null; pip install pydd-web
 | `ModuleNotFoundError: pydd` | **`pydd-web`** نصب کنید |
 | tip به `pydd/api.py` | ارتقا به >= 0.2.1 |
 | دامپ HTML ادغام | >= 0.2.1 |
-| بدون `$variable` در tip | pydump >= 0.2.2 |
+| بدون نام متغیر در tip | pydump >= 0.2.2 |
 
 ## لینک‌ها
 

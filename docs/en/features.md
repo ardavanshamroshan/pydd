@@ -6,7 +6,7 @@
 - **Laravel-style helpers** — `import pydd` once, then use `dd` / `dump` as builtins project-wide
 - **Interactive HTML** — dark Symfony-style theme with expand/collapse on nested structures
 - **Shared inspection core** — same `DumpNode` tree as [pydump](https://pypi.org/project/pydump-dd/)
-- **Call-site tips** — `$variable · kind · type` and `// file:line` in HTML and terminal
+- **Call-site tips** — `variable · kind · type` and `// file:line` in HTML and terminal
 - **Multiple values** — pass positional and keyword arguments; each gets its own dump block
 - **Zero-config FastAPI** — middleware and exception handler installed on `import pydd`
 - **Explicit Flask / Django hooks** — `install_flask(app)` and `PyddMiddleware`
