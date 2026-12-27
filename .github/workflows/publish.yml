@@ -1,0 +1,55 @@
+name: Publish release to PyPI
+run-name: Publish ${{ inputs.tag }} to PyPI
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: GitHub release tag (vX.Y.Z)
+        required: true
+        type: string
+      wheel_sha256:
+        description: SHA256 of the tested wheel
+        required: true
+        type: string
+      sdist_sha256:
+        description: SHA256 of the tested source archive
+        required: true
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: publish-pypi
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Download and verify published GitHub release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          WHEEL_HASH: ${{ inputs.wheel_sha256 }}
+          SDIST_HASH: ${{ inputs.sdist_sha256 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$WHEEL_HASH" =~ ^[0-9a-f]{64}$ && "$SDIST_HASH" =~ ^[0-9a-f]{64}$ ]]
+          [[ "$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" == false ]]
+          base="pydd_web-${TAG#v}"
+          wheel="$base-py3-none-any.whl"
+          sdist="$base.tar.gz"
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dist --pattern "$wheel" --pattern "$sdist"
+          cd dist
+          printf '%s  %s\n' "$WHEEL_HASH" "$wheel" "$SDIST_HASH" "$sdist" | shasum -a 256 -c -
+      - name: Publish verified files to PyPI
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # release/v1
