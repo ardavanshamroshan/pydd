@@ -161,7 +161,7 @@ uv run uvicorn main:app --reload
 
 ### Install into the pydd repo itself (development)
 
-Check [pyproject.toml](https://github.com/ardavanshamroshan/pydd/blob/main/pyproject.toml) for the required `pydump-dd` version. For a source checkout requiring 0.2.4, you can install the [matching terminal package](https://github.com/ardavanshamroshan/pydump) from a sibling checkout with `python -m pip install -e ../pydump` before installing pydd in the same virtual environment.
+Check [pyproject.toml](https://github.com/ardavanshamroshan/pydd/blob/main/pyproject.toml) for the required `pydump-dd` version. For a source checkout requiring 0.2.5, you can install the [matching terminal package](https://github.com/ardavanshamroshan/pydump) from a sibling checkout with `python -m pip install -e ../pydump` before installing pydd in the same virtual environment.
 
 ```bash
 cd /path/to/pydd
@@ -334,6 +334,22 @@ def debug_dump(request):
 `PyddMiddleware` sets the request context and catches `DdException` in `__call__`, returning `HttpResponse(status=500)`.
 
 ---
+
+## Debugging pytest tests
+
+Call `dd()` in a test or fixture and run `python -m pytest` as usual.
+Pytest shows the values and source location, then stops the session with exit code 1.
+No capture flags or plugin configuration are needed.
+
+```python
+from pydd import dd
+
+def test_profile():
+    profile = {"name": "Alice"}
+    dd(profile)
+```
+
+Use `dump()` to continue running tests. Normal pytest output capture applies to `dump()`.
 
 ## Usage reference
 

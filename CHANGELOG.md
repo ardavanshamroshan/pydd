@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.5] - 2026-12-27
+
+### Added
+- In pytest tests and fixtures, `dd()` shows the dump with default capture and stops the session with exit code 1.
+- Requires `pydump-dd>=0.2.5` for terminal dumps. HTTP and FastAPI startup behavior is unchanged.
+
 ## [0.2.4] - 2026-08-12
 
 ### Added

@@ -116,7 +116,8 @@ Import صریح هم ممکن است: `from pydd import dd, dump, render_html, r
 | زمینه | رفتار |
 |-------|--------|
 | داخل درخواست HTTP | دامپ **HTML** تعاملی → پاسخ **500** |
-| CLI / اسکریپت / تست | دامپ **ترمینال** با pydump → `SystemExit(1)` |
+| تست یا fixture در pytest | نمایش دامپ و توقف اجرای تست‌ها با کد ۱ |
+| CLI / اسکریپت | دامپ **ترمینال** با pydump → `SystemExit(1)` |
 | `dd(fastapi_app)` هنگام boot | **آماده‌سازی** HTML روی هر درخواست؛ سرور زنده می‌ماند |
 
 ## pydump در مقابل pydd

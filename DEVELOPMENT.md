@@ -44,7 +44,7 @@ No circular imports. HTML and text formatters share **`inspect_value()`** only.
 ## `dd()` decision tree (`api.py`)
 
 ```
-build_html(*args, **kwargs)
+dd(*args, **kwargs)
     │
     ├─ in_request() ?
     │     └─ raise DdException(html)  → framework returns 500
@@ -53,8 +53,7 @@ build_html(*args, **kwargs)
     │     └─ arm(app, html)           → boot mode, return (no exit)
     │
     └─ else
-          └─ print render_text(...)   → pydump terminal
-             raise SystemExit(1)
+          └─ pydump.dd(...) → pytest.exit during tests, SystemExit(1) in scripts
 ```
 
 ### Request detection (`context.py`)

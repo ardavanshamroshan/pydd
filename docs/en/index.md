@@ -116,7 +116,8 @@ Explicit import still works: `from pydd import dd, dump, render_html, render_tex
 | Context | Behavior |
 |---------|----------|
 | Inside an HTTP request | Interactive **HTML** dump → HTTP **500** response |
-| CLI / script / test | **Terminal** dump via pydump → `SystemExit(1)` |
+| pytest test or fixture | Show the dump and stop the session with exit code 1 |
+| CLI / script | **Terminal** dump via pydump → `SystemExit(1)` |
 | `dd(fastapi_app)` at boot | **Arm** HTML on every request; server stays running |
 
 ## pydump vs pydd

@@ -11,6 +11,22 @@
 | `configure(project_root=...)` | Set base path for `// file:line` tips |
 | `install_helpers()` | Inject web-aware `dd`/`dump` into builtins |
 
+## Debugging pytest tests
+
+Call `dd()` in a test or fixture and run `python -m pytest` as usual.
+Pytest shows the values and source location, then stops the session with exit code 1.
+No capture flags or plugin configuration are needed.
+
+```python
+from pydd import dd
+
+def test_profile():
+    profile = {"name": "Alice"}
+    dd(profile)
+```
+
+Use `dump()` to continue running tests. Normal pytest output capture applies to `dump()`.
+
 ## Public types
 
 | Symbol | Description |
@@ -45,11 +61,11 @@ from pydd.integrations import (
 ```
 dd(*args, **kwargs)
   │
-  ├─ build HTML page
-  │
   ├─ in HTTP request?  → raise DdException(page)  → framework returns 500 HTML
   │
   ├─ FastAPI app in args/kwargs?  → arm boot HTML on app, return
+  │
+  ├─ pytest test or fixture? → pytest.exit with the dump and exit code 1
   │
   └─ else  → print terminal dump, SystemExit(1)
 ```

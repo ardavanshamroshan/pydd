@@ -1,6 +1,10 @@
 """Smoke tests for pydd."""
 
-from pydd import DdException, configure, dump, render_html, render_text
+import subprocess
+import sys
+
+import pytest
+from pydd import DdException, configure, dd, dump, render_html, render_text
 
 
 def test_render_html_dict():
@@ -55,7 +59,6 @@ def test_configure():
 def test_dd_boot_mode_no_exit():
     from fastapi import FastAPI
     from fastapi.testclient import TestClient
-    from pydd import dd
 
     app = FastAPI()
     dd(app)
@@ -66,26 +69,69 @@ def test_dd_boot_mode_no_exit():
     assert 'sf-dump' in r.text
 
 
-def test_dd_var_outside_request_does_not_arm():
+def test_dd_var_outside_request_does_not_arm(monkeypatch, capsys):
     """FastAPI existing must not hijack dd(var) into boot mode."""
     from fastapi import FastAPI
-    import pytest
-    from pydd import dd
 
     app = FastAPI()
+    monkeypatch.delenv('PYTEST_CURRENT_TEST')
     with pytest.raises(SystemExit) as exc:
         dd({'x': 1})
     assert exc.value.code == 1
+    assert 'test_pydd.py:' in capsys.readouterr().err
     assert getattr(app, '_pydd_boot_html', None) is None
 
 
 def test_builtins_helpers_override_pydump():
     import builtins
-    import pytest
-    from pydd import dd, dump
 
     assert builtins.dd is dd
     assert builtins.dump is dump
     dump('via-builtin')
-    with pytest.raises(SystemExit):
+    with pytest.raises(pytest.exit.Exception) as exc:
         builtins.dd({'x': 1})
+    assert exc.value.returncode == 1
+
+
+def test_request_dd_still_returns_html_during_pytest():
+    from fastapi import FastAPI
+    from fastapi.testclient import TestClient
+
+    app = FastAPI()
+
+    @app.get('/')
+    async def index():
+        dd('request dump')
+
+    with TestClient(app) as client:
+        response = client.get('/')
+    assert response.status_code == 500
+    assert response.headers['content-type'].startswith('text/html')
+    assert 'request dump' in response.text
+
+
+def test_fixture_dd_stops_pytest_with_default_capture(tmp_path):
+    test = tmp_path / 'test_profile.py'
+    test.write_text('''import pytest
+from pydd import dd
+
+@pytest.fixture
+def service():
+    profile = {'name': 'Alice'}
+    dd(profile)
+
+def test_first(service):
+    pass
+
+def test_second(service):
+    pass
+''')
+    result = subprocess.run(
+        [sys.executable, '-m', 'pytest', test.name], cwd=tmp_path,
+        capture_output=True, text=True, timeout=30,
+    )
+    output = result.stdout + result.stderr
+    assert result.returncode == 1, output
+    assert output.count('Alice') == 1, output
+    assert 'test_profile.py:7' in output and '$profile' in output
+    assert 'SystemExit' not in output and 'AssertionError' not in output

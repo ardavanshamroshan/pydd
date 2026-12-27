@@ -55,9 +55,10 @@
 
 When not in an HTTP request and no FastAPI app is passed to `dd()`:
 
-- Delegates to pydump ANSI formatter on stderr
+- In pytest tests and fixtures, `dd()` shows the dump and stops the session with exit code 1
+- In scripts, pydump writes to stderr
 - Skips pydd internal frames in call-site tips
-- `dd()` raises `SystemExit(1)` after printing
+- In scripts, `dd()` raises `SystemExit(1)` after printing
 
 ## Configuration
 

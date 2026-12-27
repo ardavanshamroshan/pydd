@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from pydump import configure as pydump_configure
+from pydump import dd as pydump_dd
 from pydump import render_text as pydump_render_text
 from pydump.helpers import install_helpers as _install_helpers
 
@@ -50,17 +51,15 @@ def dd(*args: Any, **kwargs: Any) -> None:
 
     - Inside wired HTTP request → raise DdException(HTML)
     - With FastAPI app arg → arm dump (server stays up; refresh tab)
-    - Else → terminal text (pydump) + SystemExit(1)
+    - Else → pydump stops the pytest session or CLI process
     """
-    page = build_html(*args, **kwargs)
     if in_request():
-        raise DdException(page)
+        raise DdException(build_html(*args, **kwargs))
     app = find_app(*args, **kwargs)
     if app is not None:
-        arm(app, page)
+        arm(app, build_html(*args, **kwargs))
         return
-    print(render_text(*args, **kwargs), file=sys.stderr)
-    raise SystemExit(1)
+    pydump_dd(*args, skip_packages=_SKIP, **kwargs)
 
 
 def install_helpers() -> None:

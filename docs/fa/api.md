@@ -11,6 +11,12 @@
 | `configure(project_root=...)` | مسیر پایه برای tipهای `// file:line` |
 | `install_helpers()` | تزریق `dd`/`dump` آگاه از وب به builtins |
 
+## اشکال‌زدایی در pytest
+
+در تست یا fixture از `dd()` استفاده کنید و `python -m pytest` را بدون گزینهٔ اضافی اجرا کنید.
+pytest مقدارها و محل فراخوانی را نشان می‌دهد و کل اجرای تست‌ها را با کد ۱ متوقف می‌کند.
+برای ادامهٔ اجرای تست‌ها از `dump()` استفاده کنید. خروجی آن طبق تنظیمات pytest ضبط می‌شود.
+
 ## انواع عمومی
 
 | نماد | توضیح |
@@ -45,11 +51,11 @@ from pydd.integrations import (
 ```
 dd(*args, **kwargs)
   │
-  ├─ ساخت صفحه HTML
-  │
   ├─ در HTTP؟  → raise DdException(page)  → فریم‌ورک 500 HTML
   │
   ├─ app FastAPI در args/kwargs?  → arm boot HTML، return
+  │
+  ├─ در تست یا fixture؟ → نمایش دامپ و توقف pytest با کد ۱
   │
   └─ else  → چاپ ترمینال، SystemExit(1)
 ```
